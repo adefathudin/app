@@ -2,16 +2,19 @@ const menuButton = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#main-nav');
 
 if (menuButton && menu) {
+  const isEnglish = document.documentElement.lang === 'en';
   const closeMenu = () => {
     menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Buka menu');
+    menuButton.setAttribute('aria-label', isEnglish ? 'Open menu' : 'Buka menu');
     menu.classList.remove('is-open');
   };
 
   menuButton.addEventListener('click', () => {
     const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
     menuButton.setAttribute('aria-expanded', String(!isOpen));
-    menuButton.setAttribute('aria-label', isOpen ? 'Buka menu' : 'Tutup menu');
+    menuButton.setAttribute('aria-label', isOpen
+      ? (isEnglish ? 'Open menu' : 'Buka menu')
+      : (isEnglish ? 'Close menu' : 'Tutup menu'));
     menu.classList.toggle('is-open', !isOpen);
   });
 
