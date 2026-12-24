@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.adefathudin.wamiau",
+      "sha256_cert_fingerprints": [
+        "35:69:A4:7F:26:BF:F9:E6:02:F0:AB:55:BE:04:AC:CD:F9:D1:4D:2A:46:E1:E8:F7:31:31:A1:C3:A6:7C:27:A9"
+      ]
+    }
+  }
+]

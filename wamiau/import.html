@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Impor Stiker ke WAMiau</title>
+    <meta name="description" content="Buka tautan stiker Telegram ini langsung di aplikasi Android WAMiau." />
+    <link rel="icon" type="image/png" href="assets/app-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="import">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="WAMiau Home">
+                <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+                <span>WAMiau</span>
+            </a>
+
+            <nav class="header-nav" aria-label="Main Navigation">
+                <a href="index.html" data-i18n="nav_home">Beranda</a>
+                <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-toggle" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container" style="max-width: 680px;">
+                <div class="workflow-card"
+                    style="background: var(--surface); align-items: center; text-align: center; padding: 36px 28px;">
+                    <img src="assets/mochi-mascot.png" alt="Mochi maskot WAMiau"
+                        style="width: 112px; height: 112px; object-fit: contain;" />
+
+                    <span id="import-badge" class="pill pill-yellow">Telegram → WAMiau</span>
+
+                    <h1 id="import-heading" class="hero-title"
+                        style="font-size: clamp(1.7rem, 3.6vw, 2.35rem); margin-bottom: 10px;">
+                        Siap disimpan ke WAMiau!
+                    </h1>
+
+                    <p id="import-desc" class="hero-lead" style="margin-bottom: 22px; max-width: 48ch;">
+                        Ketuk tombol di bawah untuk langsung membuka aplikasi WAMiau dan menyimpan stiker ini ke
+                        koleksimu.
+                    </p>
+
+                    <div class="hero-cta-row" style="justify-content: center; margin-bottom: 14px;">
+                        <a id="open-app-btn" href="wamiau://import" class="btn btn-mint" hidden>
+                            Buka di Aplikasi WAMiau
+                        </a>
+                        <a id="play-store-btn"
+                            href="https://play.google.com/store/apps/details?id=com.adefathudin.wamiau"
+                            class="btn btn-surface" target="_blank" rel="noopener noreferrer">
+                            Unduh WAMiau di Play Store
+                        </a>
+                    </div>
+
+                    <p id="import-note" style="margin: 0; font-size: 0.88rem; color: var(--ink-muted);">
+                        Pastikan aplikasi WAMiau sudah terpasang di HP Android kamu.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-link">
+                    <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+                    <span>WAMiau</span>
+                </a>
+                <p data-i18n="footer_desc">
+                    Aplikasi pendamping independen oleh Ade Fathudin. Tidak berafiliasi dengan WhatsApp LLC maupun
+                    Telegram FZ-LLC.
+                </p>
+            </div>
+            <div class="footer-meta">
+                <div class="footer-links">
+                    <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+                    <span aria-hidden="true">•</span>
+                    <code>com.adefathudin.wamiau</code>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        (() => {
+            'use strict';
+            const CODE_RE = /^[A-Za-z0-9_-]+\.[A-Za-z0-9_-]{22}$/;
+            const PACK_RE = /^[A-Za-z0-9_]{1,64}$/;
+
+            const params = new URLSearchParams(window.location.search);
+            const rawCode = (params.get('code') || '').trim();
+            const rawPack = (params.get('pack') || '').trim();
+
+            const badge = document.getElementById('import-badge');
+            const heading = document.getElementById('import-heading');
+            const desc = document.getElementById('import-desc');
+            const openBtn = document.getElementById('open-app-btn');
+            const note = document.getElementById('import-note');
+
+            const langButtons = document.querySelectorAll('.lang-btn');
+            const playBtn = document.getElementById('play-store-btn');
+
+            let deepLink = '';
+            let linkMode = 'invalid';
+            if (rawCode && rawCode.length <= 512 && CODE_RE.test(rawCode)) {
+                deepLink = 'wamiau://import?code=' + encodeURIComponent(rawCode);
+                linkMode = 'sticker';
+            } else if (rawPack && PACK_RE.test(rawPack)) {
+                deepLink = 'wamiau://import?pack=' + encodeURIComponent(rawPack);
+                linkMode = 'pack';
+            }
+
+            if (deepLink && openBtn) {
+                openBtn.href = deepLink;
+                openBtn.hidden = false;
+            }
+
+            function renderImportCopy() {
+                const lang = (document.documentElement.lang || 'id').toLowerCase().startsWith('en') ? 'en' : 'id';
+                const copy = lang === 'en'
+                    ? {
+                        stickerTitle: 'Sticker ready for WAMiau!',
+                        stickerDesc: 'Tap the button below to open WAMiau and automatically save this sticker into your collection.',
+                        packTitle: 'Telegram pack ready to open!',
+                        packDesc: 'Tap the button below to preview pack "{pack}" inside WAMiau and pick your favorite stickers.',
+                        openBtn: 'Open in WAMiau',
+                        playBtn: 'Get WAMiau on Play Store',
+                        invalidTitle: 'Invalid or incomplete link',
+                        invalidDesc: 'Send a sticker to the WAMiau Telegram bot to get a fresh import link.',
+                        note: 'Make sure WAMiau is installed on your Android phone.'
+                    }
+                    : {
+                        stickerTitle: 'Stiker siap disimpan ke WAMiau!',
+                        stickerDesc: 'Ketuk tombol di bawah untuk membuka aplikasi WAMiau dan menyimpan stiker ini otomatis ke koleksimu.',
+                        packTitle: 'Pack Telegram siap dibuka!',
+                        packDesc: 'Ketuk tombol di bawah untuk membuka pratinjau pack "{pack}" di WAMiau dan pilih stiker favoritmu.',
+                        openBtn: 'Buka di Aplikasi WAMiau',
+                        playBtn: 'Unduh WAMiau di Play Store',
+                        invalidTitle: 'Tautan tidak valid atau tidak lengkap',
+                        invalidDesc: 'Kirim stiker ke bot Telegram WAMiau untuk mendapatkan tautan impor baru.',
+                        note: 'Pastikan aplikasi WAMiau sudah terpasang di HP Android kamu.'
+                    };
+
+                if (playBtn) playBtn.textContent = copy.playBtn;
+                if (openBtn) openBtn.textContent = copy.openBtn;
+                if (note) note.textContent = copy.note;
+
+                if (linkMode === 'sticker') {
+                    if (badge) badge.textContent = 'Sticker Import';
+                    if (heading) heading.textContent = copy.stickerTitle;
+                    if (desc) desc.textContent = copy.stickerDesc;
+                } else if (linkMode === 'pack') {
+                    if (badge) badge.textContent = 'Pack: ' + rawPack;
+                    if (heading) heading.textContent = copy.packTitle;
+                    if (desc) desc.textContent = copy.packDesc.replace('{pack}', rawPack);
+                } else {
+                    if (badge) badge.textContent = 'WAMiau';
+                    if (heading) heading.textContent = copy.invalidTitle;
+                    if (desc) desc.textContent = copy.invalidDesc;
+                }
+            }
+
+            renderImportCopy();
+            langButtons.forEach((btn) => btn.addEventListener('click', () => window.setTimeout(renderImportCopy, 0)));
+            if ('MutationObserver' in window) {
+                new MutationObserver(renderImportCopy).observe(document.documentElement, {
+                    attributes: true,
+                    attributeFilter: ['lang']
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
