@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAMiau — Pendamping Serba Bisa WhatsApp</title>
+  <meta
+    name="description"
+    content="Satu aplikasi Android ringan untuk chat tanpa simpan nomor, buat stiker di Studio, impor stiker Telegram, simpan status, dan kompres media."
+  />
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="WAMiau Home">
+        <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+        <span>WAMiau</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="#features" data-i18n="nav_features">Fitur</a>
+        <a href="#privacy-architecture" data-i18n="nav_privacy_architecture">Privasi &amp; Data</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="#features" data-i18n="nav_features">Fitur</a>
+        <a href="#privacy-architecture" data-i18n="nav_privacy_architecture">Privasi &amp; Data</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with Authentic WAMiau Home Screen -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill pill-yellow hero-eyebrow" data-i18n="hero_badge">Android Companion • Offline-First</span>
+          <h1 class="hero-title" data-i18n="hero_title">
+            Chat cepat &amp; stiker <mark>WhatsApp</mark> dalam satu tempat.
+          </h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            WAMiau menggabungkan Direct Chat tanpa simpan nomor, Studio Stiker dengan hapus background langsung di HP, impor paket Telegram, Status Saver, pemotong video status, hingga kompresor media.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#features" class="btn btn-mint" data-i18n="hero_cta_features">Lihat Semua Alat</a>
+            <a href="privacy-policy.html" class="btn btn-surface" data-i18n="hero_cta_privacy">Baca Kebijakan Privasi</a>
+          </div>
+
+          <div class="hero-facts">
+            <span class="hero-fact">
+              <span data-i18n="hero_fact_pkg">Paket:</span>
+              <code>com.adefathudin.wamiau</code>
+            </span>
+            <span class="hero-fact" data-i18n="hero_fact_android">Android 7.0+</span>
+            <span class="hero-fact" data-i18n="hero_fact_no_account">Tanpa akun atau login</span>
+          </div>
+        </div>
+
+        <!-- Faithful Home Screen Preview (matching HomeScreen.kt) -->
+        <div class="device-stage">
+          <div class="phone-frame" aria-label="WAMiau Home Screen Screenshot Preview">
+            <div class="phone-screen">
+              <div class="android-statusbar">
+                <span>09:41</span>
+                <span class="android-camera-dot" aria-hidden="true"></span>
+                <span>5G • 100%</span>
+              </div>
+
+              <div class="app-viewport">
+                <!-- App Topbar -->
+                <div class="app-topbar">
+                  <div class="app-wordmark">
+                    <img src="assets/mochi-mascot.png" alt="Mochi icon" />
+                    <span>WAMiau</span>
+                  </div>
+                  <span class="app-settings-pill">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54A.484.484 0 0 0 14 2h-4c-.25 0-.45.18-.49.42l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.32-.07.64-.07.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.42.49.42h4c.25 0 .45-.18.49-.42l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" />
+                    </svg>
+                    <span data-i18n="phone_settings">Pengaturan</span>
+                  </span>
+                </div>
+
+                <!-- Frameless Hero Mascot + Speech Bubble -->
+                <div class="app-hero-row">
+                  <button type="button" id="mascot-tap-btn" class="mascot-tap-btn" aria-label="Tap Mochi Mascot">
+                    <img src="assets/mochi-mascot.png" alt="Mochi, maskot kucing WAMiau" />
+                  </button>
+                  <div class="app-hero-copy">
+                    <div id="mochi-bubble" class="mochi-bubble" role="button" tabindex="0">
+                      Ketuk maskot untuk stiker kucing lucu! 🐾
+                    </div>
+                    <h2 class="app-hero-title" data-i18n="phone_greeting">Pendamping Serba Bisa WhatsApp</h2>
+                    <p class="app-hero-sub" data-i18n="phone_sub">
+                      Satu aplikasi untuk chat tanpa simpan nomor, kompres foto &amp; video, simpan &amp; potong status, teks keren, hingga buat stiker.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Cat-Eared Direct WhatsApp Chat Card -->
+                <div class="app-cat-card-wrap">
+                  <span class="cat-ear left" aria-hidden="true"></span>
+                  <span class="cat-ear right" aria-hidden="true"></span>
+                  <div class="app-direct-card">
+                    <p class="app-direct-title" data-i18n="phone_direct_title">Chat Langsung WhatsApp</p>
+                    <div class="app-phone-field">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="#6B52C9" aria-hidden="true">
+                        <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                      </svg>
+                      <input
+                        id="preview-phone-input"
+                        type="tel"
+                        inputmode="tel"
+                        data-i18n-placeholder="phone_direct_placeholder"
+                        placeholder="Contoh: 081234567890"
+                        aria-label="WhatsApp phone number preview"
+                      />
+                    </div>
+                    <button type="button" id="preview-chat-btn" class="app-chat-btn">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z" />
+                      </svg>
+                      <span data-i18n="phone_chat_cta">Chat</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- WA Toolkit 2-Column Grid -->
+                <p class="app-toolkit-heading" data-i18n="phone_toolkit_title">WA Toolkit</p>
+                <div class="app-tool-grid">
+                  <button type="button" class="app-tool-tile tile-yellow" data-tool="studio">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="m7.5 5.6 1.5-2.6 1.5 2.6L13 7l-2.5 1.4L9 11 7.5 8.4 5 7l2.5-1.4zm11.9 10.3L21 15l-1.6-.9L18.5 12l-.9 2.1L16 15l1.6.9.9 2.1.9-2.1zM14 2l-1.1 2.4L10.5 5.5l2.4 1.1L14 9l1.1-2.4 2.4-1.1-2.4-1.1L14 2zm6.1 5.7-1.4-1.4a1.5 1.5 0 0 0-2.1 0L2.3 20.6a1.5 1.5 0 0 0 0 2.1l1.4 1.4c.6.6 1.5.6 2.1 0L20.1 9.8c.6-.6.6-1.5 0-2.1z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_studio_title">Sticker Studio</span>
+                    <span class="tile-sub" data-i18n="tool_studio_sub">Foto, teks &amp; video → Stiker WA</span>
+                  </button>
+
+                  <button type="button" class="app-tool-tile tile-lavender" data-tool="telegram">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_telegram_title">Impor Paket Telegram</span>
+                    <span class="tile-sub" data-i18n="tool_telegram_sub">Impor paket stiker dari tautan Telegram</span>
+                  </button>
+
+                  <button type="button" class="app-tool-tile tile-peach" data-tool="status">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14v-4H8l4-4 4 4h-3v4h-2zm-5 2h12v2H6v-2z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_status_title">Status Saver</span>
+                    <span class="tile-sub" data-i18n="tool_status_sub">Foto &amp; Video</span>
+                  </button>
+
+                  <button type="button" class="app-tool-tile tile-lavender-soft" data-tool="text">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M2.5 4v3h5v12h3V7h5V4h-13zm19 5h-9v3h3v7h3v-7h3V9z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_text_title">Teks &amp; Template</span>
+                    <span class="tile-sub" data-i18n="tool_text_sub">Format &amp; Gaya</span>
+                  </button>
+
+                  <button type="button" class="app-tool-tile tile-pink" data-tool="split">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3h-3z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_split_title">Potong</span>
+                    <span class="tile-sub" data-i18n="tool_split_sub">15 / 30 / 60 dtk</span>
+                  </button>
+
+                  <button type="button" class="app-tool-tile tile-mint" data-tool="compress">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 19h3v3h2v-3h3l-4-4-4 4zm8-15h-3V1h-2v3H8l4 4 4-4zM4 9v2h16V9H4zm0 3v2h16v-2H4z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_compress_title">Kompres</span>
+                    <span class="tile-sub" data-i18n="tool_compress_sub">Foto &amp; Video</span>
+                  </button>
+
+                  <button type="button" class="app-tool-tile tile-cream" data-tool="qr">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M3 11h8V3H3v8zm2-6h4v4H5V5zm8-2v8h8V3h-8zm6 6h-4V5h4v4zM3 21h8v-8H3v8zm2-6h4v4H5v-4zm13-2h-2v3h-3v2h3v3h2v-3h3v-2h-3v-3z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_qr_title">QR &amp; Tautan</span>
+                    <span class="tile-sub" data-i18n="tool_qr_sub">Scan QR</span>
+                  </button>
+
+                  <button type="button" class="app-tool-tile tile-lavender-soft" data-tool="catalog">
+                    <span class="tile-icon-box">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 10-2.5-1.5L15 12V4h5v8z" />
+                      </svg>
+                    </span>
+                    <span class="tile-title" data-i18n="tool_catalog_title">Koleksi Stiker</span>
+                    <span class="tile-sub" data-i18n="tool_catalog_sub">Katalog</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Bottom Navigation -->
+              <div class="app-bottom-nav" aria-hidden="true">
+                <div class="app-nav-item is-selected">
+                  <span class="app-nav-pill" data-i18n="phone_nav_home">Beranda</span>
+                </div>
+                <div class="app-nav-item">
+                  <span class="app-nav-pill" data-i18n="phone_nav_collection">Koleksi</span>
+                </div>
+                <div class="app-nav-item">
+                  <span class="app-nav-pill" data-i18n="phone_nav_settings">Pengaturan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-caption-box" aria-live="polite">
+            <span id="preview-caption-badge" class="preview-caption-badge">Pratinjau Layar Utama</span>
+            <span id="preview-caption-text">
+              Ketuk Mochi atau salah satu kartu alat di layar HP untuk melihat detail cara kerjanya.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Workflows -->
+    <section id="features" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill pill-lavender section-kicker" data-i18n="features_kicker">Alur Kerja Harian</span>
+          <h2 class="section-title" data-i18n="features_title">Dibuat untuk tugas WhatsApp yang sering berulang</h2>
+          <p class="section-sub" data-i18n="features_sub">
+            Setiap alat di WAMiau berfokus pada pekerjaan spesifik agar ringan dibuka saat dibutuhkan.
+          </p>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="workflow-card span-7">
+            <div>
+              <div class="workflow-top">
+                <h3 data-i18n="wf_sticker_title">Sticker Studio, Impor Telegram &amp; Katalog</h3>
+                <span class="workflow-icon tile-yellow" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="m7.5 5.6 1.5-2.6 1.5 2.6L13 7l-2.5 1.4L9 11 7.5 8.4 5 7l2.5-1.4zm11.9 10.3L21 15l-1.6-.9L18.5 12l-.9 2.1L16 15l1.6.9.9 2.1.9-2.1zM14 2l-1.1 2.4L10.5 5.5l2.4 1.1L14 9l1.1-2.4 2.4-1.1-2.4-1.1L14 2zm6.1 5.7-1.4-1.4a1.5 1.5 0 0 0-2.1 0L2.3 20.6a1.5 1.5 0 0 0 0 2.1l1.4 1.4c.6.6 1.5.6 2.1 0L20.1 9.8c.6-.6.6-1.5 0-2.1z" />
+                  </svg>
+                </span>
+              </div>
+              <p data-i18n="wf_sticker_desc">
+                Olahan stiker otomatis mengikuti batas teknis WhatsApp: kanvas 512×512 WebP, ukuran statis ≤ 100 KB, pemisahan otomatis paket di atas 30 stiker, serta dukungan WhatsApp &amp; WhatsApp Business.
+              </p>
+            </div>
+            <ul class="spec-list">
+              <li data-i18n="wf_sticker_spec_1">512×512 WebP</li>
+              <li data-i18n="wf_sticker_spec_2">Hapus Background Offline</li>
+              <li data-i18n="wf_sticker_spec_3">Pilih Stiker Tertentu</li>
+              <li data-i18n="wf_sticker_spec_4">Auto-Split 3–30 Stiker</li>
+            </ul>
+          </article>
+
+          <article class="workflow-card span-5">
+            <div>
+              <div class="workflow-top">
+                <h3 data-i18n="wf_direct_title">Chat Langsung &amp; Kode QR</h3>
+                <span class="workflow-icon tile-mint" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z" />
+                  </svg>
+                </span>
+              </div>
+              <p data-i18n="wf_direct_desc">
+                Hubungi kurir, toko online, atau kontak sementara tanpa memenuhi buku telepon. Tempel nomor dari papan klip, pindai kode QR, atau buat kartu tautan wa.me beserta pesan pembuka.
+              </p>
+            </div>
+            <ul class="spec-list">
+              <li data-i18n="wf_direct_spec_1">Deteksi Kode Negara</li>
+              <li data-i18n="wf_direct_spec_2">Riwayat Terakhir Lokal</li>
+              <li data-i18n="wf_direct_spec_3">Ekspor QR</li>
+            </ul>
+          </article>
+
+          <article class="workflow-card span-12">
+            <div>
+              <h3 data-i18n="wf_media_title">Utilitas Media &amp; Teks Harian</h3>
+              <p data-i18n="wf_media_desc">
+                Semua perkakas pelengkap dikelola langsung dari satu layar beranda tanpa perlu pindah aplikasi.
+              </p>
+            </div>
+            <div class="utilities-row">
+              <div class="utility-mini">
+                <strong data-i18n="util_1_title">Status Saver (SAF)</strong>
+                <span data-i18n="util_1_desc">
+                  Akses folder status yang dipilih pengguna lewat dialog sistem Android tanpa meminta izin baca seluruh galeri.
+                </span>
+              </div>
+              <div class="utility-mini">
+                <strong data-i18n="util_2_title">Potong Video 15/30/60s</strong>
+                <span data-i18n="util_2_desc">
+                  Pecah video panjang menjadi beberapa bagian berurutan yang pas untuk durasi Status.
+                </span>
+              </div>
+              <div class="utility-mini">
+                <strong data-i18n="util_3_title">Kompres Foto &amp; Video</strong>
+                <span data-i18n="util_3_desc">
+                  Preset Ringan, Seimbang, dan HD dengan perbandingan ukuran sebelum dan sesudah.
+                </span>
+              </div>
+              <div class="utility-mini">
+                <strong data-i18n="util_4_title">Teks &amp; Balasan Cepat</strong>
+                <span data-i18n="util_4_desc">
+                  Simpan template pesan toko/kerja, format teks, huruf warna, dan pesan kosong.
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local-first vs Network Architecture -->
+    <section id="privacy-architecture" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill pill-mint section-kicker" data-i18n="arch_kicker">Transparansi Data</span>
+          <h2 class="section-title" data-i18n="arch_title">Apa yang diproses di HP vs. lewat jaringan</h2>
+          <p class="section-sub" data-i18n="arch_sub">
+            WAMiau dirancang agar mayoritas alat bekerja secara lokal tanpa akun.
+          </p>
+        </div>
+
+        <div class="architecture-split">
+          <div class="arch-panel is-local">
+            <h3>
+              <span class="pill pill-mint">Local</span>
+              <span data-i18n="arch_local_title">Berjalan Lokal di Perangkat</span>
+            </h3>
+            <ul class="clean-list">
+              <li data-i18n="arch_local_1">
+                <strong>Koleksi &amp; File Stiker:</strong> Disimpan privat di database Room dan penyimpanan aplikasi di HP Anda.
+              </li>
+              <li data-i18n="arch_local_2">
+                <strong>Studio &amp; Media:</strong> Pemotongan gambar, hapus background, kompresi foto/video, dan pemotongan video diproses di perangkat.
+              </li>
+              <li data-i18n="arch_local_3">
+                <strong>Riwayat &amp; Template:</strong> Nomor chat terakhir, template balasan cepat, dan tema tersimpan lokal.
+              </li>
+              <li data-i18n="arch_local_4">
+                <strong>Izin Minimal:</strong> Menggunakan Android Photo Picker dan SAF tanpa izin baca penyimpanan massal.
+              </li>
+            </ul>
+          </div>
+
+          <div class="arch-panel is-network">
+            <h3>
+              <span class="pill pill-yellow">Network</span>
+              <span data-i18n="arch_net_title">Membutuhkan Koneksi Internet</span>
+            </h3>
+            <ul class="clean-list">
+              <li data-i18n="arch_net_1">
+                <strong>Impor Paket Telegram:</strong> Hanya saat Anda memasukkan tautan paket Telegram publik untuk dikonversi ke format WebP.
+              </li>
+              <li data-i18n="arch_net_2">
+                <strong>Katalog Stiker Online:</strong> Mengambil daftar dan gambar stiker dari server katalog ketika tab Katalog dibuka.
+              </li>
+              <li data-i18n="arch_net_3">
+                <strong>Iklan &amp; Pembaruan Play:</strong> SDK Google AdMob dan Google Play Update/Review.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Banner CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="mochi-banner">
+          <div class="mochi-banner-left">
+            <img src="assets/mochi-mascot.png" alt="Mochi WAMiau" />
+            <div>
+              <h2 data-i18n="banner_title">Butuh detail lengkap izin &amp; privasi?</h2>
+              <p data-i18n="banner_desc">
+                Lihat dokumentasi lengkap Kebijakan Privasi WAMiau untuk Google Play dan pengguna.
+              </p>
+            </div>
+          </div>
+          <a href="privacy-policy.html" class="btn btn-surface" data-i18n="banner_cta">Buka Kebijakan Privasi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-link">
+          <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+          <span>WAMiau</span>
+        </a>
+        <p data-i18n="footer_desc">
+          Aplikasi pendamping independen oleh Ade Fathudin. Tidak berafiliasi dengan WhatsApp LLC maupun Telegram FZ-LLC.
+        </p>
+      </div>
+
+      <div class="footer-meta">
+        <div class="footer-links">
+          <span data-i18n="footer_contact_label">Kontak Developer:</span>
+          <a href="mailto:adefathudin76@gmail.com"><strong>adefathudin76@gmail.com</strong></a>
+          <button type="button" id="copy-email-btn" class="copy-email-btn">
+            <span class="copy-label" data-i18n="footer_copy_email">Salin Email</span>
+          </button>
+        </div>
+        <div class="footer-links">
+          <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+          <span aria-hidden="true">•</span>
+          <code>com.adefathudin.wamiau</code>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

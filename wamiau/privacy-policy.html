@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — WAMiau</title>
+  <meta
+    name="description"
+    content="Kebijakan Privasi resmi aplikasi Android WAMiau (com.adefathudin.wamiau). Transparan soal penyimpanan lokal, izin perangkat, dan layanan pihak ketiga."
+  />
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="privacy">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="WAMiau Home">
+        <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+        <span>WAMiau</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="index.html" data-i18n="nav_home">Beranda</a>
+        <a href="index.html#features" data-i18n="nav_features">Fitur</a>
+        <a href="privacy-policy.html" aria-current="page" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="index.html" data-i18n="nav_home">Beranda</a>
+        <a href="index.html#features" data-i18n="nav_features">Fitur</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="policy-hero">
+      <div class="container">
+        <span class="pill pill-yellow" data-i18n="privacy_kicker">Dokumen Resmi • com.adefathudin.wamiau</span>
+        <h1 class="hero-title" style="margin-top: 14px;" data-i18n="privacy_title">Kebijakan Privasi WAMiau</h1>
+        <p class="hero-lead" style="margin-bottom: 0;" data-i18n="privacy_lead">
+          Penjelasan jelas dan jujur tentang bagaimana WAMiau menangani data, izin perangkat, penyimpanan lokal, serta layanan pihak ketiga.
+        </p>
+        <div class="policy-meta-row">
+          <span class="pill pill-mint" data-i18n="privacy_updated">Berlaku sejak: 24 Desember 2026</span>
+          <span class="pill pill-lavender" data-i18n="privacy_dev_pill">Developer: Ade Fathudin</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container policy-layout">
+      <aside class="policy-toc" aria-label="Table of Contents">
+        <p class="policy-toc-title" data-i18n="toc_title">Daftar Isi</p>
+        <ol>
+          <li><a href="#summary" data-i18n="toc_1">Ringkasan Singkat</a></li>
+          <li><a href="#local-data" data-i18n="toc_2">Data Lokal di Perangkat</a></li>
+          <li><a href="#permissions" data-i18n="toc_3">Izin Aplikasi</a></li>
+          <li><a href="#network-features" data-i18n="toc_4">Fitur Jaringan Opsional</a></li>
+          <li><a href="#third-party" data-i18n="toc_5">Layanan Pihak Ketiga</a></li>
+          <li><a href="#retention" data-i18n="toc_6">Retensi &amp; Penghapusan Data</a></li>
+          <li><a href="#children" data-i18n="toc_7">Privasi Anak</a></li>
+          <li><a href="#contact" data-i18n="toc_8">Perubahan &amp; Kontak</a></li>
+        </ol>
+      </aside>
+
+      <article class="policy-article">
+        <div id="summary" class="policy-summary-card">
+          <h2 data-i18n="sum_title">Ringkasan Singkat</h2>
+          <p data-i18n="sum_lead" style="margin: 0;">
+            WAMiau dirancang agar Anda bisa memakai sebagian besar alat langsung di perangkat tanpa membuat akun atau mengunggah data pribadi.
+          </p>
+          <div class="policy-summary-grid">
+            <div class="policy-summary-item">
+              <strong data-i18n="sum_1_t">Tanpa Akun &amp; Login</strong>
+              <span data-i18n="sum_1_b">Tidak ada pendaftaran email, kata sandi, maupun profil pengguna di server kami.</span>
+            </div>
+            <div class="policy-summary-item">
+              <strong data-i18n="sum_2_t">Stiker Disimpan Lokal</strong>
+              <span data-i18n="sum_2_b">Koleksi stiker, template teks, dan riwayat nomor chat tersimpan di HP Anda saja.</span>
+            </div>
+            <div class="policy-summary-item">
+              <strong data-i18n="sum_3_t">Izin Seperlunya</strong>
+              <span data-i18n="sum_3_b">Kamera hanya untuk QR; pilih foto/status memakai Photo Picker &amp; SAF resmi Android.</span>
+            </div>
+            <div class="policy-summary-item">
+              <strong data-i18n="sum_4_t">Layanan Pihak Ketiga</strong>
+              <span data-i18n="sum_4_b">Menggunakan Google AdMob, Google Play Services, dan layanan konversi Telegram saat diminta.</span>
+            </div>
+          </div>
+        </div>
+
+        <section id="local-data" class="policy-section">
+          <h2 data-i18n="sec2_title">1. Informasi yang Disimpan Secara Lokal di Perangkat</h2>
+          <p data-i18n="sec2_p1">
+            WAMiau tidak mengharuskan Anda membuat akun dan tidak mengumpulkan daftar kontak, isi pesan WhatsApp pribadi, maupun kredensial akun Telegram Anda.
+          </p>
+          <p data-i18n="sec2_p2">
+            Data berikut disimpan secara lokal di penyimpanan pribadi aplikasi pada perangkat Anda agar fitur aplikasi berjalan:
+          </p>
+          <ul>
+            <li data-i18n="sec2_li1">
+              <strong>Koleksi &amp; File Stiker:</strong> Gambar stiker WebP, nama koleksi, ikon tray, dan metadata paket yang Anda buat di Sticker Studio atau simpan dari Katalog/Telegram.
+            </li>
+            <li data-i18n="sec2_li2">
+              <strong>Riwayat Chat Langsung &amp; Template:</strong> Nomor tujuan terakhir yang Anda buka melalui Direct Chat dan template balasan cepat yang Anda tulis sendiri di menu Teks &amp; Template.
+            </li>
+            <li data-i18n="sec2_li3">
+              <strong>Preferensi Aplikasi:</strong> Pengaturan bahasa, tema (Terang/Gelap/Sistem), animasi maskot, dan getar umpan balik.
+            </li>
+            <li data-i18n="sec2_li4">
+              <strong>Cache Pratinjau Sementara:</strong> File sementara hasil pratinjau katalog atau konversi yang dapat dihapus kapan saja melalui menu Pengaturan.
+            </li>
+          </ul>
+        </section>
+
+        <section id="permissions" class="policy-section">
+          <h2 data-i18n="sec3_title">2. Izin Perangkat yang Digunakan</h2>
+          <p data-i18n="sec3_p1">
+            WAMiau menerapkan prinsip izin minimal dan tidak meminta izin akses penyimpanan luas seperti <code>READ_EXTERNAL_STORAGE</code> atau <code>READ_MEDIA_IMAGES</code>.
+          </p>
+          <div class="policy-table-wrap">
+            <table class="policy-table">
+              <thead>
+                <tr>
+                  <th data-i18n="perm_col_1">Izin / Mekanisme</th>
+                  <th data-i18n="perm_col_2">Tujuan Penggunaan</th>
+                  <th data-i18n="perm_col_3">Kapan Diminta</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="perm_r1_1">Kamera (<code>CAMERA</code>)</td>
+                  <td data-i18n="perm_r1_2">Memindai kode QR untuk mengisi nomor atau tautan WhatsApp di fitur Pemindai QR.</td>
+                  <td data-i18n="perm_r1_3">Hanya saat Anda membuka Pemindai QR.</td>
+                </tr>
+                <tr>
+                  <td data-i18n="perm_r2_1">Android Photo Picker &amp; Storage Access Framework (SAF)</td>
+                  <td data-i18n="perm_r2_2">Memilih foto/video untuk Studio &amp; Kompresor, serta mengakses folder <code>.Statuses</code> yang Anda pilih secara eksplisit di Status Saver.</td>
+                  <td data-i18n="perm_r2_3">Saat Anda memilih file atau folder secara manual.</td>
+                </tr>
+                <tr>
+                  <td data-i18n="perm_r3_1">Internet &amp; Status Jaringan (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
+                  <td data-i18n="perm_r3_2">Mengambil katalog stiker online, memproses tautan stiker Telegram publik yang Anda minta, memeriksa pembaruan aplikasi, dan memuat iklan.</td>
+                  <td data-i18n="perm_r3_3">Otomatis hanya ketika fitur jaringan digunakan.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="network-features" class="policy-section">
+          <h2 data-i18n="sec4_title">3. Fitur Jaringan Opsional &amp; Pemrosesan Media</h2>
+          <p data-i18n="sec4_p1">
+            <strong>Pemrosesan di Perangkat:</strong> Fitur Sticker Studio (pemotongan foto, hapus background, penambahan teks, konversi video ke stiker), Kompresor Media, Pemotong Video Status, dan pembuatan kode QR berjalan secara lokal di perangkat Anda.
+          </p>
+          <p data-i18n="sec4_p2">
+            <strong>Impor Paket Telegram &amp; Katalog Stiker:</strong> Jika Anda memilih mengimpor paket stiker Telegram publik atau membuka Katalog Stiker, aplikasi hanya mengirimkan nama/tautan paket stiker publik tersebut ke server konversi atau mengambil file stiker statis/animasi terkait. Server tidak menerima kontak, pesan pribadi, atau identitas akun Anda.
+          </p>
+        </section>
+
+        <section id="third-party" class="policy-section">
+          <h2 data-i18n="sec5_title">4. Layanan Pihak Ketiga &amp; Integrasi WhatsApp</h2>
+          <p data-i18n="sec5_p1">
+            WAMiau menggunakan beberapa layanan pihak ketiga resmi untuk mendukung distribusi aplikasi dan operasional:
+          </p>
+          <ul>
+            <li data-i18n="sec5_li1">
+              <strong>Google AdMob:</strong> Digunakan untuk menampilkan banner iklan di aplikasi. Google dapat memproses Advertising ID perangkat, alamat IP (untuk lokasi perkiraan), informasi perangkat, dan data interaksi iklan sesuai <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google</a>.
+            </li>
+            <li data-i18n="sec5_li2">
+              <strong>Google Play Services (In-App Update &amp; In-App Review):</strong> Digunakan untuk memberi tahu pembaruan versi aplikasi dan menampilkan dialog penilaian Play Store.
+            </li>
+            <li data-i18n="sec5_li3">
+              <strong>WhatsApp &amp; WhatsApp Business:</strong> Saat Anda menekan tombol tambah stiker atau buka chat, paket stiker (melalui <code>StickerContentProvider</code>) atau nomor/teks chat dikirim langsung ke aplikasi WhatsApp di perangkat Anda berdasarkan tindakan eksplisit Anda. WAMiau tidak berafiliasi dengan WhatsApp LLC maupun Telegram FZ-LLC.
+            </li>
+          </ul>
+        </section>
+
+        <section id="retention" class="policy-section">
+          <h2 data-i18n="sec6_title">5. Retensi, Kontrol &amp; Penghapusan Data</h2>
+          <p data-i18n="sec6_p1">
+            Karena data pengguna Anda disimpan secara lokal di perangkat, Anda memegang kendali penuh atas data tersebut:
+          </p>
+          <ul>
+            <li data-i18n="sec6_li1">Anda dapat menghapus cache pratinjau sementara di menu <strong>Pengaturan &rarr; Penyimpanan</strong>.</li>
+            <li data-i18n="sec6_li2">Anda dapat menghapus koleksi stiker atau riwayat chat tertentu langsung dari antarmuka aplikasi.</li>
+            <li data-i18n="sec6_li3">Menghapus instalasi (uninstall) WAMiau atau membersihkan data aplikasi melalui Pengaturan Android akan menghapus seluruh koleksi lokal, preferensi, dan riwayat secara permanen.</li>
+          </ul>
+        </section>
+
+        <section id="children" class="policy-section">
+          <h2 data-i18n="sec7_title">6. Privasi Anak</h2>
+          <p data-i18n="sec7_p1">
+            WAMiau tidak ditujukan untuk anak-anak di bawah usia 13 tahun (atau batas usia minimum yang berlaku di wilayah Anda). Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak. Jika Anda merasa ada data yang perlu dihapus atau ditinjau, hubungi kami melalui email di bawah.
+          </p>
+        </section>
+
+        <section id="contact" class="policy-section">
+          <h2 data-i18n="sec8_title">7. Pembaruan Kebijakan &amp; Kontak</h2>
+          <p data-i18n="sec8_p1">
+            Kebijakan Privasi ini dapat diperbarui sewaktu-waktu apabila ada perubahan fitur atau kepatuhan regulasi. Versi terbaru akan selalu tersedia di halaman resmi: <code>https://app.adefathudin.my.id/wamiau/privacy-policy.html</code>.
+          </p>
+          <p data-i18n="sec8_p2">
+            Jika Anda memiliki pertanyaan mengenai privasi atau praktik data aplikasi WAMiau (<code>com.adefathudin.wamiau</code>), silakan hubungi developer <strong>Ade Fathudin</strong> di <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a>.
+          </p>
+        </section>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-link">
+          <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+          <span>WAMiau</span>
+        </a>
+        <p data-i18n="footer_desc">
+          Aplikasi pendamping independen oleh Ade Fathudin. Tidak berafiliasi dengan WhatsApp LLC maupun Telegram FZ-LLC.
+        </p>
+      </div>
+
+      <div class="footer-meta">
+        <div class="footer-links">
+          <span data-i18n="footer_contact_label">Kontak Developer:</span>
+          <a href="mailto:adefathudin76@gmail.com"><strong>adefathudin76@gmail.com</strong></a>
+          <button type="button" id="copy-email-btn" class="copy-email-btn">
+            <span class="copy-label" data-i18n="footer_copy_email">Salin Email</span>
+          </button>
+        </div>
+        <div class="footer-links">
+          <a href="index.html" data-i18n="nav_home">Beranda</a>
+          <span aria-hidden="true">•</span>
+          <code>com.adefathudin.wamiau</code>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
