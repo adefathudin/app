@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T03:19:46Z",
+  "packs": [
+    {
+      "id": "happicatthings_part1",
+      "title": "Cat things (Part 1)",
+      "author": "WAMiau",
+      "description": "Imported from Telegram: HappiCATthings",
+      "category": "cat",
+      "animated": true,
+      "coverUrl": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/01.webp",
+      "stickers": [
+        {
+          "id": "01",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/01.webp",
+          "emoji": "🥳"
+        },
+        {
+          "id": "02",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/02.webp",
+          "emoji": "😌"
+        },
+        {
+          "id": "03",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/03.webp",
+          "emoji": "😭"
+        },
+        {
+          "id": "04",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/04.webp",
+          "emoji": "😛"
+        },
+        {
+          "id": "05",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/05.webp",
+          "emoji": "🤪"
+        },
+        {
+          "id": "06",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/06.webp",
+          "emoji": "😛"
+        },
+        {
+          "id": "07",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/07.webp",
+          "emoji": "😮"
+        },
+        {
+          "id": "08",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/08.webp",
+          "emoji": "🤤"
+        },
+        {
+          "id": "09",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/09.webp",
+          "emoji": "☺️"
+        },
+        {
+          "id": "10",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/10.webp",
+          "emoji": "😛"
+        },
+        {
+          "id": "11",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/11.webp",
+          "emoji": "😗"
+        },
+        {
+          "id": "12",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/12.webp",
+          "emoji": "🙂"
+        },
+        {
+          "id": "13",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/13.webp",
+          "emoji": "😒"
+        },
+        {
+          "id": "14",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/14.webp",
+          "emoji": "😦"
+        },
+        {
+          "id": "15",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/15.webp",
+          "emoji": "🤤"
+        },
+        {
+          "id": "16",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/16.webp",
+          "emoji": "🥳"
+        },
+        {
+          "id": "17",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/17.webp",
+          "emoji": "😟"
+        },
+        {
+          "id": "18",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/18.webp",
+          "emoji": "😕"
+        },
+        {
+          "id": "19",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/19.webp",
+          "emoji": "👀"
+        },
+        {
+          "id": "20",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/20.webp",
+          "emoji": "😫"
+        },
+        {
+          "id": "21",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/21.webp",
+          "emoji": "😡"
+        },
+        {
+          "id": "22",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/22.webp",
+          "emoji": "😡"
+        },
+        {
+          "id": "23",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/23.webp",
+          "emoji": "🥳"
+        },
+        {
+          "id": "24",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/24.webp",
+          "emoji": "🥳"
+        },
+        {
+          "id": "25",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/25.webp",
+          "emoji": "🫨"
+        },
+        {
+          "id": "26",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/26.webp",
+          "emoji": "🚗"
+        },
+        {
+          "id": "27",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/27.webp",
+          "emoji": "🤤"
+        },
+        {
+          "id": "28",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/28.webp",
+          "emoji": "🤬"
+        },
+        {
+          "id": "29",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/29.webp",
+          "emoji": "😴"
+        },
+        {
+          "id": "30",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part1/30.webp",
+          "emoji": "🫨"
+        }
+      ]
+    },
+    {
+      "id": "happicatthings_part2",
+      "title": "Cat things (Part 2)",
+      "author": "WAMiau",
+      "description": "Imported from Telegram: HappiCATthings",
+      "category": "cat",
+      "animated": true,
+      "coverUrl": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/01.webp",
+      "stickers": [
+        {
+          "id": "01",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/01.webp",
+          "emoji": "😦"
+        },
+        {
+          "id": "02",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/02.webp",
+          "emoji": "😒"
+        },
+        {
+          "id": "03",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/03.webp",
+          "emoji": "🙂"
+        },
+        {
+          "id": "04",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/04.webp",
+          "emoji": "👆"
+        },
+        {
+          "id": "05",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/05.webp",
+          "emoji": "🤮"
+        },
+        {
+          "id": "06",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/06.webp",
+          "emoji": "😩"
+        },
+        {
+          "id": "07",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/07.webp",
+          "emoji": "🤨"
+        },
+        {
+          "id": "08",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/08.webp",
+          "emoji": "📞"
+        },
+        {
+          "id": "09",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/09.webp",
+          "emoji": "👀"
+        },
+        {
+          "id": "10",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/10.webp",
+          "emoji": "🛁"
+        },
+        {
+          "id": "11",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/11.webp",
+          "emoji": "🙂"
+        },
+        {
+          "id": "12",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/12.webp",
+          "emoji": "🥹"
+        },
+        {
+          "id": "13",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/13.webp",
+          "emoji": "👀"
+        },
+        {
+          "id": "14",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/14.webp",
+          "emoji": "👀"
+        },
+        {
+          "id": "15",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/15.webp",
+          "emoji": "🤪"
+        },
+        {
+          "id": "16",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/16.webp",
+          "emoji": "🤨"
+        },
+        {
+          "id": "17",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/17.webp",
+          "emoji": "😣"
+        },
+        {
+          "id": "18",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/18.webp",
+          "emoji": "🤨"
+        },
+        {
+          "id": "19",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/19.webp",
+          "emoji": "😂"
+        },
+        {
+          "id": "20",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/20.webp",
+          "emoji": "🤬"
+        },
+        {
+          "id": "21",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/21.webp",
+          "emoji": "😯"
+        },
+        {
+          "id": "22",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/22.webp",
+          "emoji": "🫤"
+        },
+        {
+          "id": "23",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/23.webp",
+          "emoji": "🥹"
+        },
+        {
+          "id": "24",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/24.webp",
+          "emoji": "😂"
+        },
+        {
+          "id": "25",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/25.webp",
+          "emoji": "😫"
+        },
+        {
+          "id": "26",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/26.webp",
+          "emoji": "😜"
+        },
+        {
+          "id": "27",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/27.webp",
+          "emoji": "💣"
+        },
+        {
+          "id": "28",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/28.webp",
+          "emoji": "☺️"
+        },
+        {
+          "id": "29",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/29.webp",
+          "emoji": "🥳"
+        },
+        {
+          "id": "30",
+          "url": "https://cdn.adefathudin.my.id/packs/happicatthings_part2/30.webp",
+          "emoji": "☺️"
+        }
+      ]
+    }
+  ]
+}
