@@ -1,22 +1,21 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WAMiau — Pendamping Serba Bisa WhatsApp</title>
-  <meta
-    name="description"
-    content="Satu aplikasi Android ringan untuk chat tanpa simpan nomor, buat stiker di Studio, impor stiker Telegram, simpan status, dan kompres media."
-  />
+  <meta name="description"
+    content="Satu aplikasi Android ringan untuk chat tanpa simpan nomor, buat stiker di Studio, impor stiker Telegram, simpan status, dan kompres media." />
   <link rel="icon" type="image/png" href="assets/app-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body data-page="home">
   <header class="site-header">
     <div class="container header-inner">
@@ -37,15 +36,10 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
 
-        <button
-          type="button"
-          id="menu-toggle"
-          class="menu-toggle"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-          aria-label="Menu"
-        >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer"
+          aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round">
             <line x1="4" y1="7" x2="20" y2="7" />
             <line x1="4" y1="12" x2="20" y2="12" />
             <line x1="4" y1="17" x2="20" y2="17" />
@@ -73,13 +67,14 @@
             Chat cepat &amp; stiker <mark>WhatsApp</mark> dalam satu tempat.
           </h1>
           <p class="hero-lead" data-i18n="hero_lead">
-            WAMiau menggabungkan Direct Chat tanpa simpan nomor, Studio Stiker dengan hapus background langsung di HP, impor paket Telegram, Status Saver, pemotong video status, hingga kompresor media.
+            WAMiau menggabungkan Direct Chat tanpa simpan nomor, Studio Stiker dengan hapus background langsung di HP,
+            impor paket Telegram, Status Saver, pemotong video status, hingga kompresor media.
           </p>
 
           <div class="hero-cta-row">
-            <a href="https://play.google.com/store/apps/details?id=com.adefathudin.wamiau" class="btn btn-mint" target="_blank" rel="noopener noreferrer" data-i18n="hero_cta_download">Unduh di Play Store</a>
-            <a href="#features" class="btn btn-surface" data-i18n="hero_cta_features">Lihat Semua Alat</a>
-            <a href="privacy-policy.html" class="btn btn-surface" data-i18n="hero_cta_privacy">Baca Kebijakan Privasi</a>
+            <a href="#features" class="btn btn-mint" data-i18n="hero_cta_features">Lihat Semua Alat</a>
+            <a href="privacy-policy.html" class="btn btn-surface" data-i18n="hero_cta_privacy">Baca Kebijakan
+              Privasi</a>
           </div>
 
           <div class="hero-facts">
@@ -111,7 +106,8 @@
                   </div>
                   <span class="app-settings-pill">
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54A.484.484 0 0 0 14 2h-4c-.25 0-.45.18-.49.42l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.32-.07.64-.07.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.42.49.42h4c.25 0 .45-.18.49-.42l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" />
+                      <path
+                        d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54A.484.484 0 0 0 14 2h-4c-.25 0-.45.18-.49.42l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.32-.07.64-.07.94s.02.63.06.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.42.49.42h4c.25 0 .45-.18.49-.42l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z" />
                     </svg>
                     <span data-i18n="phone_settings">Pengaturan</span>
                   </span>
@@ -128,7 +124,8 @@
                     </div>
                     <h2 class="app-hero-title" data-i18n="phone_greeting">Pendamping Serba Bisa WhatsApp</h2>
                     <p class="app-hero-sub" data-i18n="phone_sub">
-                      Satu aplikasi untuk chat tanpa simpan nomor, kompres foto &amp; video, simpan &amp; potong status, teks keren, hingga buat stiker.
+                      Satu aplikasi untuk chat tanpa simpan nomor, kompres foto &amp; video, simpan &amp; potong status,
+                      teks keren, hingga buat stiker.
                     </p>
                   </div>
                 </div>
@@ -141,20 +138,17 @@
                     <p class="app-direct-title" data-i18n="phone_direct_title">Chat Langsung WhatsApp</p>
                     <div class="app-phone-field">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="#6B52C9" aria-hidden="true">
-                        <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        <path
+                          d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
                       </svg>
-                      <input
-                        id="preview-phone-input"
-                        type="tel"
-                        inputmode="tel"
-                        data-i18n-placeholder="phone_direct_placeholder"
-                        placeholder="Contoh: 081234567890"
-                        aria-label="WhatsApp phone number preview"
-                      />
+                      <input id="preview-phone-input" type="tel" inputmode="tel"
+                        data-i18n-placeholder="phone_direct_placeholder" placeholder="Contoh: 081234567890"
+                        aria-label="WhatsApp phone number preview" />
                     </div>
                     <button type="button" id="preview-chat-btn" class="app-chat-btn">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z" />
+                        <path
+                          d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z" />
                       </svg>
                       <span data-i18n="phone_chat_cta">Chat</span>
                     </button>
@@ -167,7 +161,8 @@
                   <button type="button" class="app-tool-tile tile-yellow" data-tool="studio">
                     <span class="tile-icon-box">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="m7.5 5.6 1.5-2.6 1.5 2.6L13 7l-2.5 1.4L9 11 7.5 8.4 5 7l2.5-1.4zm11.9 10.3L21 15l-1.6-.9L18.5 12l-.9 2.1L16 15l1.6.9.9 2.1.9-2.1zM14 2l-1.1 2.4L10.5 5.5l2.4 1.1L14 9l1.1-2.4 2.4-1.1-2.4-1.1L14 2zm6.1 5.7-1.4-1.4a1.5 1.5 0 0 0-2.1 0L2.3 20.6a1.5 1.5 0 0 0 0 2.1l1.4 1.4c.6.6 1.5.6 2.1 0L20.1 9.8c.6-.6.6-1.5 0-2.1z" />
+                        <path
+                          d="m7.5 5.6 1.5-2.6 1.5 2.6L13 7l-2.5 1.4L9 11 7.5 8.4 5 7l2.5-1.4zm11.9 10.3L21 15l-1.6-.9L18.5 12l-.9 2.1L16 15l1.6.9.9 2.1.9-2.1zM14 2l-1.1 2.4L10.5 5.5l2.4 1.1L14 9l1.1-2.4 2.4-1.1-2.4-1.1L14 2zm6.1 5.7-1.4-1.4a1.5 1.5 0 0 0-2.1 0L2.3 20.6a1.5 1.5 0 0 0 0 2.1l1.4 1.4c.6.6 1.5.6 2.1 0L20.1 9.8c.6-.6.6-1.5 0-2.1z" />
                       </svg>
                     </span>
                     <span class="tile-title" data-i18n="tool_studio_title">Sticker Studio</span>
@@ -187,7 +182,8 @@
                   <button type="button" class="app-tool-tile tile-peach" data-tool="status">
                     <span class="tile-icon-box">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14v-4H8l4-4 4 4h-3v4h-2zm-5 2h12v2H6v-2z" />
+                        <path
+                          d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14v-4H8l4-4 4 4h-3v4h-2zm-5 2h12v2H6v-2z" />
                       </svg>
                     </span>
                     <span class="tile-title" data-i18n="tool_status_title">Status Saver</span>
@@ -207,7 +203,8 @@
                   <button type="button" class="app-tool-tile tile-pink" data-tool="split">
                     <span class="tile-icon-box">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3h-3z" />
+                        <path
+                          d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3h-3z" />
                       </svg>
                     </span>
                     <span class="tile-title" data-i18n="tool_split_title">Potong</span>
@@ -227,7 +224,8 @@
                   <button type="button" class="app-tool-tile tile-cream" data-tool="qr">
                     <span class="tile-icon-box">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M3 11h8V3H3v8zm2-6h4v4H5V5zm8-2v8h8V3h-8zm6 6h-4V5h4v4zM3 21h8v-8H3v8zm2-6h4v4H5v-4zm13-2h-2v3h-3v2h3v3h2v-3h3v-2h-3v-3z" />
+                        <path
+                          d="M3 11h8V3H3v8zm2-6h4v4H5V5zm8-2v8h8V3h-8zm6 6h-4V5h4v4zM3 21h8v-8H3v8zm2-6h4v4H5v-4zm13-2h-2v3h-3v2h3v3h2v-3h3v-2h-3v-3z" />
                       </svg>
                     </span>
                     <span class="tile-title" data-i18n="tool_qr_title">QR &amp; Tautan</span>
@@ -237,7 +235,8 @@
                   <button type="button" class="app-tool-tile tile-lavender-soft" data-tool="catalog">
                     <span class="tile-icon-box">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 10-2.5-1.5L15 12V4h5v8z" />
+                        <path
+                          d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 10-2.5-1.5L15 12V4h5v8z" />
                       </svg>
                     </span>
                     <span class="tile-title" data-i18n="tool_catalog_title">Koleksi Stiker</span>
@@ -289,12 +288,14 @@
                 <h3 data-i18n="wf_sticker_title">Sticker Studio, Impor Telegram &amp; Katalog</h3>
                 <span class="workflow-icon tile-yellow" aria-hidden="true">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="m7.5 5.6 1.5-2.6 1.5 2.6L13 7l-2.5 1.4L9 11 7.5 8.4 5 7l2.5-1.4zm11.9 10.3L21 15l-1.6-.9L18.5 12l-.9 2.1L16 15l1.6.9.9 2.1.9-2.1zM14 2l-1.1 2.4L10.5 5.5l2.4 1.1L14 9l1.1-2.4 2.4-1.1-2.4-1.1L14 2zm6.1 5.7-1.4-1.4a1.5 1.5 0 0 0-2.1 0L2.3 20.6a1.5 1.5 0 0 0 0 2.1l1.4 1.4c.6.6 1.5.6 2.1 0L20.1 9.8c.6-.6.6-1.5 0-2.1z" />
+                    <path
+                      d="m7.5 5.6 1.5-2.6 1.5 2.6L13 7l-2.5 1.4L9 11 7.5 8.4 5 7l2.5-1.4zm11.9 10.3L21 15l-1.6-.9L18.5 12l-.9 2.1L16 15l1.6.9.9 2.1.9-2.1zM14 2l-1.1 2.4L10.5 5.5l2.4 1.1L14 9l1.1-2.4 2.4-1.1-2.4-1.1L14 2zm6.1 5.7-1.4-1.4a1.5 1.5 0 0 0-2.1 0L2.3 20.6a1.5 1.5 0 0 0 0 2.1l1.4 1.4c.6.6 1.5.6 2.1 0L20.1 9.8c.6-.6.6-1.5 0-2.1z" />
                   </svg>
                 </span>
               </div>
               <p data-i18n="wf_sticker_desc">
-                Olahan stiker otomatis mengikuti batas teknis WhatsApp: kanvas 512×512 WebP, ukuran statis ≤ 100 KB, pemisahan otomatis paket di atas 30 stiker, serta dukungan WhatsApp &amp; WhatsApp Business.
+                Olahan stiker otomatis mengikuti batas teknis WhatsApp: kanvas 512×512 WebP, ukuran statis ≤ 100 KB,
+                pemisahan otomatis paket di atas 30 stiker, serta dukungan WhatsApp &amp; WhatsApp Business.
               </p>
             </div>
             <ul class="spec-list">
@@ -311,12 +312,14 @@
                 <h3 data-i18n="wf_direct_title">Chat Langsung &amp; Kode QR</h3>
                 <span class="workflow-icon tile-mint" aria-hidden="true">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z" />
+                    <path
+                      d="M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z" />
                   </svg>
                 </span>
               </div>
               <p data-i18n="wf_direct_desc">
-                Hubungi kurir, toko online, atau kontak sementara tanpa memenuhi buku telepon. Tempel nomor dari papan klip, pindai kode QR, atau buat kartu tautan wa.me beserta pesan pembuka.
+                Hubungi kurir, toko online, atau kontak sementara tanpa memenuhi buku telepon. Tempel nomor dari papan
+                klip, pindai kode QR, atau buat kartu tautan wa.me beserta pesan pembuka.
               </p>
             </div>
             <ul class="spec-list">
@@ -337,7 +340,8 @@
               <div class="utility-mini">
                 <strong data-i18n="util_1_title">Status Saver (SAF)</strong>
                 <span data-i18n="util_1_desc">
-                  Akses folder status yang dipilih pengguna lewat dialog sistem Android tanpa meminta izin baca seluruh galeri.
+                  Akses folder status yang dipilih pengguna lewat dialog sistem Android tanpa meminta izin baca seluruh
+                  galeri.
                 </span>
               </div>
               <div class="utility-mini">
@@ -383,16 +387,20 @@
             </h3>
             <ul class="clean-list">
               <li data-i18n="arch_local_1">
-                <strong>Koleksi &amp; File Stiker:</strong> Disimpan privat di database Room dan penyimpanan aplikasi di HP Anda.
+                <strong>Koleksi &amp; File Stiker:</strong> Disimpan privat di database Room dan penyimpanan aplikasi di
+                HP Anda.
               </li>
               <li data-i18n="arch_local_2">
-                <strong>Studio &amp; Media:</strong> Pemotongan gambar, hapus background, kompresi foto/video, dan pemotongan video diproses di perangkat.
+                <strong>Studio &amp; Media:</strong> Pemotongan gambar, hapus background, kompresi foto/video, dan
+                pemotongan video diproses di perangkat.
               </li>
               <li data-i18n="arch_local_3">
-                <strong>Riwayat &amp; Template:</strong> Nomor chat terakhir, template balasan cepat, dan tema tersimpan lokal.
+                <strong>Riwayat &amp; Template:</strong> Nomor chat terakhir, template balasan cepat, dan tema tersimpan
+                lokal.
               </li>
               <li data-i18n="arch_local_4">
-                <strong>Izin Minimal:</strong> Menggunakan Android Photo Picker dan SAF tanpa izin baca penyimpanan massal.
+                <strong>Izin Minimal:</strong> Menggunakan Android Photo Picker dan SAF tanpa izin baca penyimpanan
+                massal.
               </li>
             </ul>
           </div>
@@ -404,10 +412,12 @@
             </h3>
             <ul class="clean-list">
               <li data-i18n="arch_net_1">
-                <strong>Impor Paket Telegram:</strong> Hanya saat Anda memasukkan tautan paket Telegram publik untuk dikonversi ke format WebP.
+                <strong>Impor Paket Telegram:</strong> Hanya saat Anda memasukkan tautan paket Telegram publik untuk
+                dikonversi ke format WebP.
               </li>
               <li data-i18n="arch_net_2">
-                <strong>Katalog Stiker Online:</strong> Mengambil daftar dan gambar stiker dari server katalog ketika tab Katalog dibuka.
+                <strong>Katalog Stiker Online:</strong> Mengambil daftar dan gambar stiker dari server katalog ketika
+                tab Katalog dibuka.
               </li>
               <li data-i18n="arch_net_3">
                 <strong>Iklan &amp; Pembaruan Play:</strong> SDK Google AdMob dan Google Play Update/Review.
@@ -445,20 +455,23 @@
           <span>WAMiau</span>
         </a>
         <p data-i18n="footer_desc">
-          Aplikasi pendamping independen oleh Ade Fathudin. Tidak berafiliasi dengan WhatsApp LLC maupun Telegram FZ-LLC.
+          Aplikasi pendamping independen oleh Ade Fathudin. Tidak berafiliasi dengan WhatsApp LLC maupun Telegram
+          FZ-LLC.
         </p>
       </div>
 
       <div class="footer-meta">
         <div class="footer-links">
           <span data-i18n="footer_contact_label">Kontak Developer:</span>
-          <a href="mailto:aftissoftware@gmail.com"><strong>aftissoftware@gmail.com</strong></a>
+          <a href="mailto:adefathudin76@gmail.com"><strong>adefathudin76@gmail.com</strong></a>
           <button type="button" id="copy-email-btn" class="copy-email-btn">
             <span class="copy-label" data-i18n="footer_copy_email">Salin Email</span>
           </button>
         </div>
         <div class="footer-links">
           <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+          <span aria-hidden="true">•</span>
+          <a href="terms-of-service.html" data-i18n="nav_terms">Persyaratan Layanan</a>
           <span aria-hidden="true">•</span>
           <code>com.adefathudin.wamiau</code>
         </div>
@@ -468,4 +481,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>

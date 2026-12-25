@@ -9,16 +9,18 @@
       meta_home_desc: 'Satu aplikasi Android ringan untuk chat tanpa simpan nomor, buat stiker di Studio, impor stiker Telegram, simpan status, dan kompres media.',
       meta_privacy_title: 'Kebijakan Privasi — WAMiau',
       meta_privacy_desc: 'Kebijakan Privasi resmi aplikasi Android WAMiau (com.adefathudin.wamiau). Transparan soal penyimpanan lokal, izin perangkat, dan layanan pihak ketiga.',
+      meta_terms_title: 'Persyaratan Layanan — WAMiau',
+      meta_terms_desc: 'Persyaratan Layanan resmi aplikasi Android WAMiau (com.adefathudin.wamiau). Aturan penggunaan, hak kekayaan intelektual, layanan pihak ketiga, dan kontak developer.',
 
       nav_features: 'Fitur',
       nav_privacy_architecture: 'Privasi & Data',
       nav_privacy_policy: 'Kebijakan Privasi',
+      nav_terms: 'Persyaratan Layanan',
       nav_home: 'Beranda',
 
       hero_badge: 'Android Companion • Offline-First',
       hero_title: 'Chat cepat &amp; stiker <mark>WhatsApp</mark> dalam satu tempat.',
       hero_lead: 'WAMiau menggabungkan Direct Chat tanpa simpan nomor, Studio Stiker dengan hapus background langsung di HP, impor paket Telegram, Status Saver, pemotong video status, hingga kompresor media.',
-      hero_cta_download: 'Unduh di Play Store',
       hero_cta_features: 'Lihat Semua Alat',
       hero_cta_privacy: 'Baca Kebijakan Privasi',
       hero_fact_pkg: 'Paket:',
@@ -195,7 +197,71 @@
 
       sec8_title: '7. Pembaruan Kebijakan &amp; Kontak',
       sec8_p1: 'Kebijakan Privasi ini dapat diperbarui sewaktu-waktu apabila ada perubahan fitur atau kepatuhan regulasi. Versi terbaru akan selalu tersedia di halaman resmi: <code>https://app.adefathudin.my.id/wamiau/privacy-policy.html</code>.',
-      sec8_p2: 'Jika Anda memiliki pertanyaan mengenai privasi atau praktik data aplikasi WAMiau (<code>com.adefathudin.wamiau</code>), silakan hubungi developer <strong>Ade Fathudin</strong> di <a href="mailto:aftissoftware@gmail.com">aftissoftware@gmail.com</a>.'
+      sec8_p2: 'Jika Anda memiliki pertanyaan mengenai privasi atau praktik data aplikasi WAMiau (<code>com.adefathudin.wamiau</code>), silakan hubungi developer <strong>Ade Fathudin</strong> di <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a>.',
+
+      terms_kicker: 'Dokumen Resmi • com.adefathudin.wamiau',
+      terms_title: 'Persyaratan Layanan WAMiau',
+      terms_lead: 'Ketentuan penggunaan aplikasi Android WAMiau, termasuk tanggung jawab pengguna, hak kekayaan intelektual, layanan pihak ketiga, dan kontak resmi pengembang.',
+      terms_updated: 'Berlaku sejak: 25 Desember 2026',
+      terms_dev_pill: 'Developer: Ade Fathudin',
+
+      terms_toc_1: 'Ringkasan Singkat',
+      terms_toc_2: 'Penerimaan &amp; Layanan',
+      terms_toc_3: 'Penggunaan yang Diizinkan',
+      terms_toc_4: 'Konten &amp; Hak Cipta',
+      terms_toc_5: 'Pihak Ketiga &amp; Afiliasi',
+      terms_toc_6: 'Biaya &amp; Iklan',
+      terms_toc_7: 'Batasan Tanggung Jawab',
+      terms_toc_8: 'Hukum, Pembaruan &amp; Kontak',
+
+      terms_sum_title: 'Ringkasan Singkat',
+      terms_sum_lead: 'Dengan mengunduh atau menggunakan WAMiau, Anda menyetujui ketentuan sederhana dan transparan di bawah ini.',
+      terms_sum_1_t: 'Gratis &amp; Tanpa Akun',
+      terms_sum_1_b: 'Seluruh alat utama dapat dipakai gratis tanpa login, tanpa langganan, didukung iklan banner.',
+      terms_sum_2_t: 'Konten Milik Anda',
+      terms_sum_2_b: 'Stiker dan media yang Anda olah lokal tetap menjadi milik dan tanggung jawab Anda.',
+      terms_sum_3_t: 'Aplikasi Independen',
+      terms_sum_3_b: 'WAMiau bukan produk resmi dan tidak berafiliasi dengan WhatsApp LLC maupun Telegram FZ-LLC.',
+      terms_sum_4_t: 'Dukungan Jelas',
+      terms_sum_4_b: 'Pertanyaan, keluhan, atau laporan pelanggaran hak cipta dapat dikirim langsung ke email pengembang.',
+
+      terms_s1_title: '1. Penerimaan Persyaratan &amp; Deskripsi Layanan',
+      terms_s1_p1: 'Persyaratan Layanan ini merupakan perjanjian antara Anda dan pengembang independen <strong>Ade Fathudin</strong> terkait penggunaan aplikasi Android <strong>WAMiau</strong> (<code>com.adefathudin.wamiau</code>) beserta layanan konversi pendukung terkait.',
+      terms_s1_p2: 'WAMiau menyediakan perangkat utilitas pendamping WhatsApp, antara lain: Sticker Studio, impor paket stiker Telegram publik, katalog stiker, Status Saver berbasis Storage Access Framework (SAF), pemotong video status, kompresor foto dan video, pembuat dan pemindai kode QR untuk Direct Chat, serta alat teks dan template balasan cepat.',
+      terms_s1_p3: 'Dengan memasang, mengakses, atau menggunakan aplikasi ini, Anda menyatakan telah membaca dan menyetujui Persyaratan Layanan ini serta <a href="privacy-policy.html">Kebijakan Privasi WAMiau</a>. Jika Anda tidak menyetujuinya, harap hentikan penggunaan dan hapus aplikasi dari perangkat Anda. Aplikasi ini ditujukan bagi pengguna berusia minimal 13 tahun (atau usia minimum sesuai hukum yang berlaku di negara Anda).',
+
+      terms_s2_title: '2. Penggunaan yang Diizinkan &amp; Larangan',
+      terms_s2_p1: 'Anda setuju untuk menggunakan WAMiau hanya untuk tujuan yang sah dan sesuai hukum yang berlaku. Anda dilarang:',
+      terms_s2_li1: 'Membuat, mengimpor, menyimpan, atau mendistribusikan stiker, gambar, video, atau teks yang melanggar hukum, mengandung ujaran kebencian, pelecehan, pornografi, kekerasan ekstrem, penipuan, atau melanggar hak pihak lain.',
+      terms_s2_li2: 'Menggunakan fitur Direct Chat, kode QR, atau template pesan untuk mengirim spam, pesan massal tanpa izin, phishing, maupun aktivitas yang mengganggu pengguna lain.',
+      terms_s2_li3: 'Melakukan rekayasa balik (<em>reverse engineering</em>), membongkar kode sumber, menyalahgunakan endpoint konversi/katalog Telegram secara otomatis (<em>scraping</em> atau serangan beban berlebih), atau mencoba melewati pembatasan teknis layanan.',
+      terms_s2_li4: 'Menggunakan nama, merek, atau aplikasi WAMiau untuk menyesatkan pihak lain seolah-olah aplikasi ini diterbitkan atau disponsori oleh WhatsApp, Meta, atau Telegram.',
+
+      terms_s3_title: '3. Konten Pengguna &amp; Hak Kekayaan Intelektual',
+      terms_s3_p1: '<strong>Kepemilikan Aplikasi:</strong> Kode sumber, antarmuka, nama, logo, maskot Mochi, ikon, serta aset asli WAMiau dilindungi oleh hukum hak cipta dan kekayaan intelektual milik <strong>Ade Fathudin</strong>. Anda diberikan lisensi terbatas, non-eksklusif, tidak dapat dipindahtangankan, dan dapat dicabut untuk menggunakan aplikasi pada perangkat Android pribadi Anda.',
+      terms_s3_p2: '<strong>Konten yang Anda Buat &amp; Impor:</strong> WAMiau tidak mengklaim kepemilikan atas foto, video, teks, atau stiker yang Anda buat secara lokal. Namun, Anda bertanggung jawab penuh memastikan Anda memiliki hak atau izin yang diperlukan sebelum mengimpor paket stiker Telegram publik, menyimpan status milik orang lain, atau membagikan ulang karya pihak ketiga ke WhatsApp.',
+      terms_s3_p3: '<strong>Penghapusan Konten Katalog:</strong> Apabila Anda adalah pemegang hak cipta yang meyakini adanya materi pada katalog stiker online WAMiau yang melanggar hak Anda, silakan kirim pemberitahuan ke <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a> beserta bukti kepemilikan dan tautan/nama paket terkait untuk ditinjau dan ditindaklanjuti.',
+
+      terms_s4_title: '4. Layanan Pihak Ketiga &amp; Penafian Afiliasi',
+      terms_s4_p1: 'WAMiau adalah aplikasi utilitas independen yang <strong>tidak berafiliasi, tidak didukung, tidak disponsori, dan tidak terhubung secara resmi</strong> dengan WhatsApp LLC, Meta Platforms, Inc., maupun Telegram FZ-LLC. Seluruh merek dagang dan nama produk terkait adalah milik masing-masing pemegang haknya.',
+      terms_s4_p2: 'Beberapa fungsi aplikasi bergantung pada atau berinteraksi dengan layanan pihak ketiga, termasuk:',
+      terms_s4_li1: '<strong>Google Play Services &amp; Google AdMob</strong> (pembaruan aplikasi, ulasan dalam aplikasi, dan iklan) sesuai persyaratan layanan Google.',
+      terms_s4_li2: '<strong>WhatsApp / WhatsApp Business</strong> saat Anda mengekspor paket stiker atau membuka tautan chat <code>wa.me</code>.',
+      terms_s4_li3: '<strong>API / Bot Telegram</strong> untuk memproses tautan paket stiker publik yang Anda masukkan sendiri secara sukarela.',
+      terms_s4_p3: 'Kami tidak mengendalikan kebijakan, perubahan teknis, atau ketersediaan layanan pihak ketiga tersebut. Penggunaan layanan pihak ketiga tunduk pada syarat dan kebijakan privasi masing-masing penyedia.',
+
+      terms_s5_title: '5. Biaya, Pembelian &amp; Iklan',
+      terms_s5_p1: 'Saat ini WAMiau tersedia secara <strong>gratis</strong> tanpa sistem langganan, keanggotaan berbayar, maupun pembelian dalam aplikasi (<em>in-app purchase</em>). Aplikasi ini didukung oleh penayangan iklan melalui <strong>Google AdMob</strong> untuk membantu biaya pemeliharaan server dan pengembangan.',
+      terms_s5_p2: 'Apabila di masa mendatang ditambahkan fitur berbayar atau langganan opsional, syarat harga, pembatalan, dan pengembalian dana akan dijelaskan dengan tegas sebelum Anda melakukan transaksi melalui Google Play Billing.',
+
+      terms_s6_title: '6. Ketersediaan Layanan &amp; Batasan Tanggung Jawab',
+      terms_s6_p1: 'WAMiau disediakan <strong>“sebagaimana adanya” (<em>as is</em>)</strong> dan <strong>“sebagaimana tersedia” (<em>as available</em>)</strong>. Kami berupaya menjaga aplikasi tetap stabil, aman, dan akurat, namun tidak menjamin bahwa seluruh fitur—khususnya impor paket Telegram, katalog online, atau kompatibilitas dengan pembaruan WhatsApp/Android di masa depan—akan selalu berjalan tanpa gangguan atau bebas dari kesalahan.',
+      terms_s6_p2: 'Sejauh diizinkan oleh hukum yang berlaku, Ade Fathudin tidak bertanggung jawab atas kerugian tidak langsung, insidental, khusus, atau kehilangan data lokal akibat penggunaan maupun ketidakmampuan menggunakan aplikasi, termasuk penghapusan koleksi stiker saat Anda membersihkan data aplikasi atau mengganti perangkat. Ketentuan ini tidak mengurangi hak-hak wajib konsumen yang dilindungi oleh hukum di negara tempat tinggal Anda (termasuk konsumen di Uni Eropa/EEA jika berlaku).',
+
+      terms_s7_title: '7. Perubahan Ketentuan, Hukum yang Berlaku &amp; Kontak',
+      terms_s7_p1: 'Kami dapat memperbarui Persyaratan Layanan ini sewaktu-waktu seiring pembaruan fitur, kebijakan Google Play, atau kewajiban hukum. Setiap perubahan akan langsung dipublikasikan di halaman resmi: <code>https://app.adefathudin.my.id/wamiau/terms-of-service.html</code> dengan tanggal berlaku terbaru. Penggunaan berkelanjutan atas WAMiau setelah perubahan dipublikasikan berarti Anda menyetujui ketentuan yang telah diperbarui.',
+      terms_s7_p2: 'Persyaratan Layanan ini diatur oleh hukum Republik Indonesia, tanpa mengesampingkan ketentuan perlindungan konsumen wajib yang berlaku di yurisdiksi tempat tinggal pengguna.',
+      terms_s7_p3: '<strong>Informasi Pengembang / Trader:</strong><br />Nama Pengembang: <strong>Ade Fathudin</strong><br />Aplikasi: WAMiau (<code>com.adefathudin.wamiau</code>)<br />Email Dukungan &amp; Legal: <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a><br />Kebijakan Privasi: <a href="privacy-policy.html">https://app.adefathudin.my.id/wamiau/privacy-policy.html</a>'
     },
 
     en: {
@@ -203,16 +269,18 @@
       meta_home_desc: 'A compact Android companion app to open WhatsApp chats without saving contacts, craft stickers in Studio, import Telegram packs, save statuses, and compress media.',
       meta_privacy_title: 'Privacy Policy — WAMiau',
       meta_privacy_desc: 'Official Privacy Policy for the WAMiau Android app (com.adefathudin.wamiau). Clear breakdown of local storage, permissions, and third-party services.',
+      meta_terms_title: 'Terms of Service — WAMiau',
+      meta_terms_desc: 'Official Terms of Service for the WAMiau Android app (com.adefathudin.wamiau). Acceptable use, intellectual property, third-party services, and developer contact.',
 
       nav_features: 'Features',
       nav_privacy_architecture: 'Privacy & Data',
       nav_privacy_policy: 'Privacy Policy',
+      nav_terms: 'Terms of Service',
       nav_home: 'Home',
 
       hero_badge: 'Android Companion • Offline-First',
       hero_title: 'Fast chats &amp; <mark>WhatsApp</mark> stickers in one tidy app.',
       hero_lead: 'WAMiau brings together Direct Chat without saving numbers, an on-device Sticker Studio with background removal, Telegram sticker import, Status Saver, video status splitting, and media compression.',
-      hero_cta_download: 'Get it on Google Play',
       hero_cta_features: 'Explore Tools',
       hero_cta_privacy: 'Read Privacy Policy',
       hero_fact_pkg: 'Package:',
@@ -389,7 +457,71 @@
 
       sec8_title: '7. Policy Updates &amp; Contact',
       sec8_p1: 'We may update this Privacy Policy when features or legal requirements change. The current version is always published at <code>https://app.adefathudin.my.id/wamiau/privacy-policy.html</code>.',
-      sec8_p2: 'If you have questions about WAMiau (<code>com.adefathudin.wamiau</code>) or this Privacy Policy, contact developer <strong>Ade Fathudin</strong> at <a href="mailto:aftissoftware@gmail.com">aftissoftware@gmail.com</a>.'
+      sec8_p2: 'If you have questions about WAMiau (<code>com.adefathudin.wamiau</code>) or this Privacy Policy, contact developer <strong>Ade Fathudin</strong> at <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a>.',
+
+      terms_kicker: 'Official Legal Notice • com.adefathudin.wamiau',
+      terms_title: 'WAMiau Terms of Service',
+      terms_lead: 'Terms governing use of the WAMiau Android app, including user responsibilities, intellectual property, third-party services, and official developer contact details.',
+      terms_updated: 'Effective date: December 25, 2026',
+      terms_dev_pill: 'Developer: Ade Fathudin',
+
+      terms_toc_1: 'Quick Summary',
+      terms_toc_2: 'Acceptance &amp; Service',
+      terms_toc_3: 'Acceptable Use',
+      terms_toc_4: 'Content &amp; IP Rights',
+      terms_toc_5: 'Third Parties &amp; Affiliation',
+      terms_toc_6: 'Pricing &amp; Ads',
+      terms_toc_7: 'Limitation of Liability',
+      terms_toc_8: 'Law, Updates &amp; Contact',
+
+      terms_sum_title: 'Quick Summary',
+      terms_sum_lead: 'By downloading or using WAMiau, you agree to these clear, straightforward terms.',
+      terms_sum_1_t: 'Free &amp; No Account',
+      terms_sum_1_b: 'All core tools are free with no login or subscriptions, supported by banner ads.',
+      terms_sum_2_t: 'Your Content Stays Yours',
+      terms_sum_2_b: 'Stickers and media you create locally remain your property and responsibility.',
+      terms_sum_3_t: 'Independent App',
+      terms_sum_3_b: 'WAMiau is not affiliated with or endorsed by WhatsApp LLC or Telegram FZ-LLC.',
+      terms_sum_4_t: 'Direct Support',
+      terms_sum_4_b: 'Questions, feedback, or copyright notices go directly to the developer email.',
+
+      terms_s1_title: '1. Acceptance of Terms &amp; Description of Service',
+      terms_s1_p1: 'These Terms of Service form an agreement between you and independent developer <strong>Ade Fathudin</strong> regarding your use of the <strong>WAMiau</strong> Android app (<code>com.adefathudin.wamiau</code>) and its companion conversion service.',
+      terms_s1_p2: 'WAMiau provides WhatsApp companion utilities including Sticker Studio, public Telegram sticker pack import, sticker catalog browsing, Status Saver using Android Storage Access Framework (SAF), video status splitter, photo/video compressor, Direct Chat QR generator/scanner, and text/quick-reply template tools.',
+      terms_s1_p3: 'By installing, accessing, or using the app, you confirm that you have read and accepted these Terms of Service and the <a href="privacy-policy.html">WAMiau Privacy Policy</a>. If you do not agree, please stop using and uninstall the app. The app is intended for users aged 13 and older (or the minimum legal age in your jurisdiction).',
+
+      terms_s2_title: '2. Acceptable Use &amp; Restrictions',
+      terms_s2_p1: 'You agree to use WAMiau only for lawful purposes. You must not:',
+      terms_s2_li1: 'Create, import, store, or share stickers, images, videos, or text that are illegal, hateful, harassing, explicit, violent, fraudulent, or infringe third-party rights.',
+      terms_s2_li2: 'Use Direct Chat, QR codes, or message templates for spam, unauthorized bulk messaging, phishing, or harassing others.',
+      terms_s2_li3: 'Reverse engineer the app, extract source code, abuse the Telegram conversion/catalog endpoints (scraping or excessive automated load), or bypass technical safeguards.',
+      terms_s2_li4: 'Use WAMiau branding to mislead others into believing the app is published or endorsed by WhatsApp, Meta, or Telegram.',
+
+      terms_s3_title: '3. User Content &amp; Intellectual Property',
+      terms_s3_p1: '<strong>App Ownership:</strong> WAMiau’s source code, design, name, logo, Mochi mascot, icons, and original assets are protected by copyright and intellectual property laws owned by <strong>Ade Fathudin</strong>. You receive a limited, non-exclusive, non-transferable, revocable license to use the app on your personal Android device.',
+      terms_s3_p2: '<strong>Your Content &amp; Imports:</strong> WAMiau does not claim ownership over photos, videos, text, or stickers you process locally. You are solely responsible for ensuring you hold the necessary rights or permission before importing public Telegram sticker packs, saving someone else’s status, or redistributing third-party artwork via WhatsApp.',
+      terms_s3_p3: '<strong>Catalog Takedown Requests:</strong> If you are a rights holder and believe any item in the online WAMiau sticker catalog infringes your rights, email <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a> with proof of ownership and the pack identifier for prompt review.',
+
+      terms_s4_title: '4. Third-Party Services &amp; Affiliation Disclaimer',
+      terms_s4_p1: 'WAMiau is an independent utility app and is <strong>not affiliated with, endorsed by, sponsored by, or officially connected to</strong> WhatsApp LLC, Meta Platforms, Inc., or Telegram FZ-LLC. All third-party trademarks belong to their respective owners.',
+      terms_s4_p2: 'Certain features interact with third-party services, including:',
+      terms_s4_li1: '<strong>Google Play Services &amp; Google AdMob</strong> (in-app updates, reviews, and advertising) subject to Google’s terms.',
+      terms_s4_li2: '<strong>WhatsApp / WhatsApp Business</strong> when you export sticker packs or launch <code>wa.me</code> chat links.',
+      terms_s4_li3: '<strong>Telegram API / Bot</strong> to fetch and convert public sticker pack links you voluntarily submit.',
+      terms_s4_p3: 'We do not control third-party policies, technical changes, or uptime. Your use of those services is governed by their respective terms and privacy policies.',
+
+      terms_s5_title: '5. Pricing, Purchases &amp; Advertising',
+      terms_s5_p1: 'WAMiau is currently provided <strong>free of charge</strong> with no subscriptions, memberships, or in-app purchases. The app is supported by banner ads served through <strong>Google AdMob</strong> to help cover hosting and development costs.',
+      terms_s5_p2: 'If optional paid features or subscriptions are introduced in the future, pricing, cancellation, and refund terms will be clearly disclosed before purchase through Google Play Billing.',
+
+      terms_s6_title: '6. Availability &amp; Limitation of Liability',
+      terms_s6_p1: 'WAMiau is provided <strong>“as is”</strong> and <strong>“as available.”</strong> While we strive to keep the app reliable and accurate, we do not guarantee uninterrupted or error-free operation—especially for external features like Telegram pack imports, online catalogs, or future WhatsApp/Android changes.',
+      terms_s6_p2: 'To the fullest extent permitted by applicable law, Ade Fathudin is not liable for indirect, incidental, or consequential damages, or loss of locally stored data resulting from your use or inability to use the app (including clearing app data or changing devices). Nothing in these Terms limits mandatory consumer protection rights available under the laws of your country of residence (including EU/EEA consumer rights where applicable).',
+
+      terms_s7_title: '7. Updates, Governing Law &amp; Contact',
+      terms_s7_p1: 'We may update these Terms of Service when features, Google Play policies, or legal requirements change. The latest version is always published at <code>https://app.adefathudin.my.id/wamiau/terms-of-service.html</code> with an updated effective date. Continued use after changes are posted constitutes acceptance of the revised Terms.',
+      terms_s7_p2: 'These Terms are governed by the laws of the Republic of Indonesia, without overriding mandatory consumer protections in your jurisdiction of residence.',
+      terms_s7_p3: '<strong>Developer / Trader Information:</strong><br />Developer Name: <strong>Ade Fathudin</strong><br />App: WAMiau (<code>com.adefathudin.wamiau</code>)<br />Support &amp; Legal Email: <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a><br />Privacy Policy: <a href="privacy-policy.html">https://app.adefathudin.my.id/wamiau/privacy-policy.html</a>'
     }
   };
 
@@ -438,6 +570,10 @@
       document.title = dict.meta_privacy_title;
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) metaDesc.setAttribute('content', dict.meta_privacy_desc);
+    } else if (pageType === 'terms') {
+      document.title = dict.meta_terms_title;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', dict.meta_terms_desc);
     } else {
       document.title = dict.meta_home_title;
       const metaDesc = document.querySelector('meta[name="description"]');
@@ -596,7 +732,7 @@
     const copyEmailBtn = document.getElementById('copy-email-btn');
     if (copyEmailBtn) {
       copyEmailBtn.addEventListener('click', async () => {
-        const email = 'aftissoftware@gmail.com';
+        const email = 'adefathudin76@gmail.com';
         try {
           await navigator.clipboard.writeText(email);
         } catch (_) {
