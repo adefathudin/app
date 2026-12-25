@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Persyaratan Layanan — WAMiau</title>
+    <meta name="description"
+        content="Persyaratan Layanan resmi aplikasi Android WAMiau (com.adefathudin.wamiau). Aturan penggunaan, hak kekayaan intelektual, layanan pihak ketiga, dan kontak developer." />
+    <link rel="icon" type="image/png" href="assets/app-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="terms">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="WAMiau Home">
+                <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+                <span>WAMiau</span>
+            </a>
+
+            <nav class="header-nav" aria-label="Main Navigation">
+                <a href="index.html" data-i18n="nav_home">Beranda</a>
+                <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+                <a href="terms-of-service.html" aria-current="page" data-i18n="nav_terms">Persyaratan Layanan</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-toggle" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false"
+                    aria-controls="mobile-drawer" aria-label="Menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                        stroke-linecap="round">
+                        <line x1="4" y1="7" x2="20" y2="7" />
+                        <line x1="4" y1="12" x2="20" y2="12" />
+                        <line x1="4" y1="17" x2="20" y2="17" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-drawer" class="mobile-drawer">
+            <div class="mobile-drawer-links">
+                <a href="index.html" data-i18n="nav_home">Beranda</a>
+                <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+                <a href="terms-of-service.html" data-i18n="nav_terms">Persyaratan Layanan</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="policy-hero">
+            <div class="container">
+                <span class="pill pill-yellow" data-i18n="terms_kicker">Dokumen Resmi • com.adefathudin.wamiau</span>
+                <h1 class="hero-title" style="margin-top: 14px;" data-i18n="terms_title">Persyaratan Layanan WAMiau</h1>
+                <p class="hero-lead" style="margin-bottom: 0;" data-i18n="terms_lead">
+                    Ketentuan penggunaan aplikasi Android WAMiau, termasuk tanggung jawab pengguna, hak kekayaan
+                    intelektual, layanan pihak ketiga, dan kontak resmi pengembang.
+                </p>
+                <div class="policy-meta-row">
+                    <span class="pill pill-mint" data-i18n="terms_updated">Berlaku sejak: 25 Desember 2026</span>
+                    <span class="pill pill-lavender" data-i18n="terms_dev_pill">Developer: Ade Fathudin</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="container policy-layout">
+            <aside class="policy-toc" aria-label="Table of Contents">
+                <p class="policy-toc-title" data-i18n="toc_title">Daftar Isi</p>
+                <ol>
+                    <li><a href="#summary" data-i18n="terms_toc_1">Ringkasan Singkat</a></li>
+                    <li><a href="#acceptance" data-i18n="terms_toc_2">Penerimaan &amp; Layanan</a></li>
+                    <li><a href="#acceptable-use" data-i18n="terms_toc_3">Penggunaan yang Diizinkan</a></li>
+                    <li><a href="#ip-content" data-i18n="terms_toc_4">Konten &amp; Hak Cipta</a></li>
+                    <li><a href="#third-party" data-i18n="terms_toc_5">Pihak Ketiga &amp; Afiliasi</a></li>
+                    <li><a href="#ads-pricing" data-i18n="terms_toc_6">Biaya &amp; Iklan</a></li>
+                    <li><a href="#liability" data-i18n="terms_toc_7">Batasan Tanggung Jawab</a></li>
+                    <li><a href="#governing-contact" data-i18n="terms_toc_8">Hukum, Pembaruan &amp; Kontak</a></li>
+                </ol>
+            </aside>
+
+            <article class="policy-article">
+                <div id="summary" class="policy-summary-card">
+                    <h2 data-i18n="terms_sum_title">Ringkasan Singkat</h2>
+                    <p data-i18n="terms_sum_lead" style="margin: 0;">
+                        Dengan mengunduh atau menggunakan WAMiau, Anda menyetujui ketentuan sederhana dan transparan di
+                        bawah ini.
+                    </p>
+                    <div class="policy-summary-grid">
+                        <div class="policy-summary-item">
+                            <strong data-i18n="terms_sum_1_t">Gratis &amp; Tanpa Akun</strong>
+                            <span data-i18n="terms_sum_1_b">Seluruh alat utama dapat dipakai gratis tanpa login, tanpa
+                                langganan, didukung iklan banner.</span>
+                        </div>
+                        <div class="policy-summary-item">
+                            <strong data-i18n="terms_sum_2_t">Konten Milik Anda</strong>
+                            <span data-i18n="terms_sum_2_b">Stiker dan media yang Anda olah lokal tetap menjadi milik
+                                dan tanggung jawab Anda.</span>
+                        </div>
+                        <div class="policy-summary-item">
+                            <strong data-i18n="terms_sum_3_t">Aplikasi Independen</strong>
+                            <span data-i18n="terms_sum_3_b">WAMiau bukan produk resmi dan tidak berafiliasi dengan
+                                WhatsApp LLC maupun Telegram FZ-LLC.</span>
+                        </div>
+                        <div class="policy-summary-item">
+                            <strong data-i18n="terms_sum_4_t">Dukungan Jelas</strong>
+                            <span data-i18n="terms_sum_4_b">Pertanyaan, keluhan, atau laporan pelanggaran hak cipta
+                                dapat dikirim langsung ke email pengembang.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <section id="acceptance" class="policy-section">
+                    <h2 data-i18n="terms_s1_title">1. Penerimaan Persyaratan &amp; Deskripsi Layanan</h2>
+                    <p data-i18n="terms_s1_p1">
+                        Persyaratan Layanan ini merupakan perjanjian antara Anda dan pengembang independen <strong>Ade
+                            Fathudin</strong> terkait penggunaan aplikasi Android <strong>WAMiau</strong>
+                        (<code>com.adefathudin.wamiau</code>) beserta layanan konversi pendukung terkait.
+                    </p>
+                    <p data-i18n="terms_s1_p2">
+                        WAMiau menyediakan perangkat utilitas pendamping WhatsApp, antara lain: Sticker Studio, impor
+                        paket stiker Telegram publik, katalog stiker, Status Saver berbasis Storage Access Framework
+                        (SAF), pemotong video status, kompresor foto dan video, pembuat dan pemindai kode QR untuk
+                        Direct Chat, serta alat teks dan template balasan cepat.
+                    </p>
+                    <p data-i18n="terms_s1_p3">
+                        Dengan memasang, mengakses, atau menggunakan aplikasi ini, Anda menyatakan telah membaca dan
+                        menyetujui Persyaratan Layanan ini serta <a href="privacy-policy.html">Kebijakan Privasi
+                            WAMiau</a>. Jika Anda tidak menyetujuinya, harap hentikan penggunaan dan hapus aplikasi dari
+                        perangkat Anda. Aplikasi ini ditujukan bagi pengguna berusia minimal 13 tahun (atau usia minimum
+                        sesuai hukum yang berlaku di negara Anda).
+                    </p>
+                </section>
+
+                <section id="acceptable-use" class="policy-section">
+                    <h2 data-i18n="terms_s2_title">2. Penggunaan yang Diizinkan &amp; Larangan</h2>
+                    <p data-i18n="terms_s2_p1">
+                        Anda setuju untuk menggunakan WAMiau hanya untuk tujuan yang sah dan sesuai hukum yang berlaku.
+                        Anda dilarang:
+                    </p>
+                    <ul>
+                        <li data-i18n="terms_s2_li1">
+                            Membuat, mengimpor, menyimpan, atau mendistribusikan stiker, gambar, video, atau teks yang
+                            melanggar hukum, mengandung ujaran kebencian, pelecehan, pornografi, kekerasan ekstrem,
+                            penipuan, atau melanggar hak pihak lain.
+                        </li>
+                        <li data-i18n="terms_s2_li2">
+                            Menggunakan fitur Direct Chat, kode QR, atau template pesan untuk mengirim spam, pesan
+                            massal tanpa izin, phishing, maupun aktivitas yang mengganggu pengguna lain.
+                        </li>
+                        <li data-i18n="terms_s2_li3">
+                            Melakukan rekayasa balik (<em>reverse engineering</em>), membongkar kode sumber,
+                            menyalahgunakan endpoint konversi/katalog Telegram secara otomatis (<em>scraping</em> atau
+                            serangan beban berlebih), atau mencoba melewati pembatasan teknis layanan.
+                        </li>
+                        <li data-i18n="terms_s2_li4">
+                            Menggunakan nama, merek, atau aplikasi WAMiau untuk menyesatkan pihak lain seolah-olah
+                            aplikasi ini diterbitkan atau disponsori oleh WhatsApp, Meta, atau Telegram.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="ip-content" class="policy-section">
+                    <h2 data-i18n="terms_s3_title">3. Konten Pengguna &amp; Hak Kekayaan Intelektual</h2>
+                    <p data-i18n="terms_s3_p1">
+                        <strong>Kepemilikan Aplikasi:</strong> Kode sumber, antarmuka, nama, logo, maskot Mochi, ikon,
+                        serta aset asli WAMiau dilindungi oleh hukum hak cipta dan kekayaan intelektual milik
+                        <strong>Ade Fathudin</strong>. Anda diberikan lisensi terbatas, non-eksklusif, tidak dapat
+                        dipindahtangankan, dan dapat dicabut untuk menggunakan aplikasi pada perangkat Android pribadi
+                        Anda.
+                    </p>
+                    <p data-i18n="terms_s3_p2">
+                        <strong>Konten yang Anda Buat &amp; Impor:</strong> WAMiau tidak mengklaim kepemilikan atas
+                        foto, video, teks, atau stiker yang Anda buat secara lokal. Namun, Anda bertanggung jawab penuh
+                        memastikan Anda memiliki hak atau izin yang diperlukan sebelum mengimpor paket stiker Telegram
+                        publik, menyimpan status milik orang lain, atau membagikan ulang karya pihak ketiga ke WhatsApp.
+                    </p>
+                    <p data-i18n="terms_s3_p3">
+                        <strong>Penghapusan Konten Katalog:</strong> Apabila Anda adalah pemegang hak cipta yang
+                        meyakini adanya materi pada katalog stiker online WAMiau yang melanggar hak Anda, silakan kirim
+                        pemberitahuan ke <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a> beserta
+                        bukti kepemilikan dan tautan/nama paket terkait untuk ditinjau dan ditindaklanjuti.
+                    </p>
+                </section>
+
+                <section id="third-party" class="policy-section">
+                    <h2 data-i18n="terms_s4_title">4. Layanan Pihak Ketiga &amp; Penafian Afiliasi</h2>
+                    <p data-i18n="terms_s4_p1">
+                        WAMiau adalah aplikasi utilitas independen yang <strong>tidak berafiliasi, tidak didukung, tidak
+                            disponsori, dan tidak terhubung secara resmi</strong> dengan WhatsApp LLC, Meta Platforms,
+                        Inc., maupun Telegram FZ-LLC. Seluruh merek dagang dan nama produk terkait adalah milik
+                        masing-masing pemegang haknya.
+                    </p>
+                    <p data-i18n="terms_s4_p2">
+                        Beberapa fungsi aplikasi bergantung pada atau berinteraksi dengan layanan pihak ketiga,
+                        termasuk:
+                    </p>
+                    <ul>
+                        <li data-i18n="terms_s4_li1">
+                            <strong>Google Play Services &amp; Google AdMob</strong> (pembaruan aplikasi, ulasan dalam
+                            aplikasi, dan iklan) sesuai persyaratan layanan Google.
+                        </li>
+                        <li data-i18n="terms_s4_li2">
+                            <strong>WhatsApp / WhatsApp Business</strong> saat Anda mengekspor paket stiker atau membuka
+                            tautan chat <code>wa.me</code>.
+                        </li>
+                        <li data-i18n="terms_s4_li3">
+                            <strong>API / Bot Telegram</strong> untuk memproses tautan paket stiker publik yang Anda
+                            masukkan sendiri secara sukarela.
+                        </li>
+                    </ul>
+                    <p data-i18n="terms_s4_p3">
+                        Kami tidak mengendalikan kebijakan, perubahan teknis, atau ketersediaan layanan pihak ketiga
+                        tersebut. Penggunaan layanan pihak ketiga tunduk pada syarat dan kebijakan privasi masing-masing
+                        penyedia.
+                    </p>
+                </section>
+
+                <section id="ads-pricing" class="policy-section">
+                    <h2 data-i18n="terms_s5_title">5. Biaya, Pembelian &amp; Iklan</h2>
+                    <p data-i18n="terms_s5_p1">
+                        Saat ini WAMiau tersedia secara <strong>gratis</strong> tanpa sistem langganan, keanggotaan
+                        berbayar, maupun pembelian dalam aplikasi (<em>in-app purchase</em>). Aplikasi ini didukung oleh
+                        penayangan iklan melalui <strong>Google AdMob</strong> untuk membantu biaya pemeliharaan server
+                        dan pengembangan.
+                    </p>
+                    <p data-i18n="terms_s5_p2">
+                        Apabila di masa mendatang ditambahkan fitur berbayar atau langganan opsional, syarat harga,
+                        pembatalan, dan pengembalian dana akan dijelaskan dengan tegas sebelum Anda melakukan transaksi
+                        melalui Google Play Billing.
+                    </p>
+                </section>
+
+                <section id="liability" class="policy-section">
+                    <h2 data-i18n="terms_s6_title">6. Ketersediaan Layanan &amp; Batasan Tanggung Jawab</h2>
+                    <p data-i18n="terms_s6_p1">
+                        WAMiau disediakan <strong>“sebagaimana adanya” (<em>as is</em>)</strong> dan
+                        <strong>“sebagaimana tersedia” (<em>as available</em>)</strong>. Kami berupaya menjaga aplikasi
+                        tetap stabil, aman, dan akurat, namun tidak menjamin bahwa seluruh fitur—khususnya impor paket
+                        Telegram, katalog online, atau kompatibilitas dengan pembaruan WhatsApp/Android di masa
+                        depan—akan selalu berjalan tanpa gangguan atau bebas dari kesalahan.
+                    </p>
+                    <p data-i18n="terms_s6_p2">
+                        Sejauh diizinkan oleh hukum yang berlaku, Ade Fathudin tidak bertanggung jawab atas kerugian
+                        tidak langsung, insidental, khusus, atau kehilangan data lokal akibat penggunaan maupun
+                        ketidakmampuan menggunakan aplikasi, termasuk penghapusan koleksi stiker saat Anda membersihkan
+                        data aplikasi atau mengganti perangkat. Ketentuan ini tidak mengurangi hak-hak wajib konsumen
+                        yang dilindungi oleh hukum di negara tempat tinggal Anda (termasuk konsumen di Uni Eropa/EEA
+                        jika berlaku).
+                    </p>
+                </section>
+
+                <section id="governing-contact" class="policy-section">
+                    <h2 data-i18n="terms_s7_title">7. Perubahan Ketentuan, Hukum yang Berlaku &amp; Kontak</h2>
+                    <p data-i18n="terms_s7_p1">
+                        Kami dapat memperbarui Persyaratan Layanan ini sewaktu-waktu seiring pembaruan fitur, kebijakan
+                        Google Play, atau kewajiban hukum. Setiap perubahan akan langsung dipublikasikan di halaman
+                        resmi: <code>https://app.adefathudin.my.id/wamiau/terms-of-service.html</code> dengan tanggal
+                        berlaku terbaru. Penggunaan berkelanjutan atas WAMiau setelah perubahan dipublikasikan berarti
+                        Anda menyetujui ketentuan yang telah diperbarui.
+                    </p>
+                    <p data-i18n="terms_s7_p2">
+                        Persyaratan Layanan ini diatur oleh hukum Republik Indonesia, tanpa mengesampingkan ketentuan
+                        perlindungan konsumen wajib yang berlaku di yurisdiksi tempat tinggal pengguna.
+                    </p>
+                    <p data-i18n="terms_s7_p3">
+                        <strong>Informasi Pengembang / Trader:</strong><br />
+                        Nama Pengembang: <strong>Ade Fathudin</strong><br />
+                        Aplikasi: WAMiau (<code>com.adefathudin.wamiau</code>)<br />
+                        Email Dukungan &amp; Legal: <a
+                            href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a><br />
+                        Kebijakan Privasi: <a
+                            href="privacy-policy.html">https://app.adefathudin.my.id/wamiau/privacy-policy.html</a>
+                    </p>
+                </section>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-link">
+                    <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+                    <span>WAMiau</span>
+                </a>
+                <p data-i18n="footer_desc">
+                    Aplikasi pendamping independen oleh Ade Fathudin. Tidak berafiliasi dengan WhatsApp LLC maupun
+                    Telegram FZ-LLC.
+                </p>
+            </div>
+
+            <div class="footer-meta">
+                <div class="footer-links">
+                    <span data-i18n="footer_contact_label">Kontak Developer:</span>
+                    <a href="mailto:adefathudin76@gmail.com"><strong>adefathudin76@gmail.com</strong></a>
+                    <button type="button" id="copy-email-btn" class="copy-email-btn">
+                        <span class="copy-label" data-i18n="footer_copy_email">Salin Email</span>
+                    </button>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html" data-i18n="nav_home">Beranda</a>
+                    <span aria-hidden="true">•</span>
+                    <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+                    <span aria-hidden="true">•</span>
+                    <code>com.adefathudin.wamiau</code>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
