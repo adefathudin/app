@@ -195,7 +195,7 @@
 
       sec8_title: '7. Pembaruan Kebijakan &amp; Kontak',
       sec8_p1: 'Kebijakan Privasi ini dapat diperbarui sewaktu-waktu apabila ada perubahan fitur atau kepatuhan regulasi. Versi terbaru akan selalu tersedia di halaman resmi: <code>https://app.adefathudin.my.id/wamiau/privacy-policy.html</code>.',
-      sec8_p2: 'Jika Anda memiliki pertanyaan mengenai privasi atau praktik data aplikasi WAMiau (<code>com.adefathudin.wamiau</code>), silakan hubungi developer <strong>Ade Fathudin</strong> di <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a>.'
+      sec8_p2: 'Jika Anda memiliki pertanyaan mengenai privasi atau praktik data aplikasi WAMiau (<code>com.adefathudin.wamiau</code>), silakan hubungi developer <strong>Ade Fathudin</strong> di <a href="mailto:aftissoftware@gmail.com">aftissoftware@gmail.com</a>.'
     },
 
     en: {
@@ -389,7 +389,7 @@
 
       sec8_title: '7. Policy Updates &amp; Contact',
       sec8_p1: 'We may update this Privacy Policy when features or legal requirements change. The current version is always published at <code>https://app.adefathudin.my.id/wamiau/privacy-policy.html</code>.',
-      sec8_p2: 'If you have questions about WAMiau (<code>com.adefathudin.wamiau</code>) or this Privacy Policy, contact developer <strong>Ade Fathudin</strong> at <a href="mailto:adefathudin76@gmail.com">adefathudin76@gmail.com</a>.'
+      sec8_p2: 'If you have questions about WAMiau (<code>com.adefathudin.wamiau</code>) or this Privacy Policy, contact developer <strong>Ade Fathudin</strong> at <a href="mailto:aftissoftware@gmail.com">aftissoftware@gmail.com</a>.'
     }
   };
 
@@ -596,7 +596,7 @@
     const copyEmailBtn = document.getElementById('copy-email-btn');
     if (copyEmailBtn) {
       copyEmailBtn.addEventListener('click', async () => {
-        const email = 'adefathudin76@gmail.com';
+        const email = 'aftissoftware@gmail.com';
         try {
           await navigator.clipboard.writeText(email);
         } catch (_) {
