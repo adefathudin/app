@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="0; url=https://t.me/stickers_move_bot" />
+    <title>Buka Bot Telegram WAMiau</title>
+    <meta name="description"
+        content="Mengarahkan ke bot Telegram @stickers_move_bot untuk mengirim dan menyimpan stiker ke WAMiau." />
+    <link rel="icon" type="image/png" href="assets/app-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+        window.location.replace('https://t.me/stickers_move_bot');
+    </script>
+</head>
+
+<body data-page="bot-redirect">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="WAMiau Home">
+                <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+                <span>WAMiau</span>
+            </a>
+
+            <nav class="header-nav" aria-label="Main Navigation">
+                <a href="index.html" data-i18n="nav_home">Beranda</a>
+                <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-toggle" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn" data-lang="id" aria-pressed="true">ID</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container" style="max-width: 640px;">
+                <div class="workflow-card"
+                    style="background: var(--surface); align-items: center; text-align: center; padding: 36px 28px;">
+                    <img src="assets/mochi-mascot.png" alt="Mochi maskot WAMiau"
+                        style="width: 112px; height: 112px; object-fit: contain;" />
+
+                    <span class="pill pill-yellow">@stickers_move_bot</span>
+
+                    <h1 id="bot-heading" class="hero-title"
+                        style="font-size: clamp(1.6rem, 3.6vw, 2.2rem); margin-bottom: 10px;">
+                        Membuka Bot Telegram…
+                    </h1>
+
+                    <p id="bot-desc" class="hero-lead" style="margin-bottom: 22px; max-width: 46ch;">
+                        Kamu sedang diarahkan ke bot Telegram <strong>@stickers_move_bot</strong>. Jika tidak otomatis
+                        berpindah, ketuk tombol di bawah.
+                    </p>
+
+                    <div class="hero-cta-row" style="justify-content: center; margin-bottom: 14px;">
+                        <a id="open-bot-btn" href="https://t.me/stickers_move_bot" class="btn btn-mint"
+                            rel="noopener noreferrer">
+                            Buka @stickers_move_bot
+                        </a>
+                        <a href="index.html" id="back-home-btn" class="btn btn-surface">
+                            Kembali ke Beranda
+                        </a>
+                    </div>
+
+                    <p id="bot-note" style="margin: 0; font-size: 0.85rem; color: var(--ink-muted);">
+                        WAMiau adalah aplikasi independen dan tidak berafiliasi dengan Telegram FZ-LLC maupun WhatsApp
+                        LLC.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-link">
+                    <img src="assets/app-icon.png" alt="Logo WAMiau" class="brand-icon" />
+                    <span>WAMiau</span>
+                </a>
+                <p data-i18n="footer_desc">
+                    Aplikasi pendamping independen oleh Ade Fathudin. Tidak berafiliasi dengan WhatsApp LLC maupun
+                    Telegram FZ-LLC.
+                </p>
+            </div>
+            <div class="footer-meta">
+                <div class="footer-links">
+                    <a href="privacy-policy.html" data-i18n="nav_privacy_policy">Kebijakan Privasi</a>
+                    <span aria-hidden="true">•</span>
+                    <code>com.adefathudin.wamiau</code>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        (() => {
+            'use strict';
+            const heading = document.getElementById('bot-heading');
+            const desc = document.getElementById('bot-desc');
+            const openBtn = document.getElementById('open-bot-btn');
+            const homeBtn = document.getElementById('back-home-btn');
+            const note = document.getElementById('bot-note');
+            const langButtons = document.querySelectorAll('.lang-btn');
+
+            function renderBotCopy() {
+                const isEn = (document.documentElement.lang || 'id').toLowerCase().startsWith('en');
+                if (isEn) {
+                    document.title = 'Open WAMiau Telegram Bot';
+                    if (heading) heading.textContent = 'Opening Telegram Bot…';
+                    if (desc) desc.innerHTML = 'Redirecting you to <strong>@stickers_move_bot</strong> on Telegram. If it does not open automatically, tap the button below.';
+                    if (openBtn) openBtn.textContent = 'Open @stickers_move_bot';
+                    if (homeBtn) homeBtn.textContent = 'Back to Home';
+                    if (note) note.textContent = 'WAMiau is an independent app and is not affiliated with Telegram FZ-LLC or WhatsApp LLC.';
+                } else {
+                    document.title = 'Buka Bot Telegram WAMiau';
+                    if (heading) heading.textContent = 'Membuka Bot Telegram…';
+                    if (desc) desc.innerHTML = 'Kamu sedang diarahkan ke bot Telegram <strong>@stickers_move_bot</strong>. Jika tidak otomatis berpindah, ketuk tombol di bawah.';
+                    if (openBtn) openBtn.textContent = 'Buka @stickers_move_bot';
+                    if (homeBtn) homeBtn.textContent = 'Kembali ke Beranda';
+                    if (note) note.textContent = 'WAMiau adalah aplikasi independen dan tidak berafiliasi dengan Telegram FZ-LLC maupun WhatsApp LLC.';
+                }
+            }
+
+            renderBotCopy();
+            langButtons.forEach((btn) => btn.addEventListener('click', () => window.setTimeout(renderBotCopy, 0)));
+            if ('MutationObserver' in window) {
+                new MutationObserver(renderBotCopy).observe(document.documentElement, {
+                    attributes: true,
+                    attributeFilter: ['lang']
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
